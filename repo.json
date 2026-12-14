@@ -1,6 +1,28 @@
 [
   {
     "Author": "UnknownX",
+    "Name": "Fractionality",
+    "Punchline": "DEPRECATED",
+    "Description": "This plugin is available as an option in ReAction now.",
+    "InternalName": "Fractionality",
+    "AssemblyVersion": "1.0.1.5",
+    "ApplicableVersion": "any",
+    "CategoryTags": [],
+    "DalamudApiLevel": 8,
+    "IconUrl": "",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/UnknownX7/Fractionality/releases/download/v1.0.1.5/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/UnknownX7/Fractionality/releases/download/v1.0.1.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/UnknownX7/Fractionality/releases/download/v1.0.1.5/latest.zip",
+    "DownloadCount": 1037,
+    "LastUpdate": "1680237651"
+  },
+  {
+    "Author": "UnknownX",
     "Name": "Cammy",
     "Punchline": "A simple editor for the game's camera settings",
     "Description": "A simple camera editor to change various game defaults such as zoom and fov.\nThis is a zoom hack, if you aren't comfortable with that fact, don't install it.",
@@ -21,34 +43,58 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
-    "DownloadCount": 64403,
+    "DownloadCount": 64522,
     "LastUpdate": "1777904465"
   },
   {
     "Author": "UnknownX",
-    "Name": "NoClippy",
-    "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
-    "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
-    "Changelog": "Fixed for 7.5 (Thanks to Zeffuro)",
-    "InternalName": "NoClippy",
-    "AssemblyVersion": "0.5.0.24",
+    "Name": "DalamudRepoBrowser",
+    "Punchline": "Browse and add third party repositories in an instant",
+    "Description": "An interface for browsing and managing third party repositories.",
+    "Changelog": "",
+    "InternalName": "DalamudRepoBrowser",
+    "AssemblyVersion": "2.0.3.3",
     "ApplicableVersion": "any",
     "CategoryTags": [
-      "jobs",
-      "utility"
+      "other"
+    ],
+    "DalamudApiLevel": 9,
+    "IconUrl": "",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
+    "DownloadCount": 16387,
+    "LastUpdate": "1700166956"
+  },
+  {
+    "Author": "UnknownX",
+    "Name": "ReAction",
+    "Punchline": "QoL for the battle system.",
+    "Description": "Improves aspects of the battle system with action stacks (like MOAction) and various QoL settings.",
+    "Changelog": "Added a blacklist for turbo hotbar keybinds",
+    "InternalName": "ReAction",
+    "AssemblyVersion": "1.3.5.1",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "jobs"
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "",
     "ImageUrls": [
       ""
     ],
-    "DownloadLinkInstall": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
+    "DownloadLinkInstall": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
-    "DownloadCount": 95329,
-    "LastUpdate": "1777510404"
+    "DownloadLinkTesting": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
+    "DownloadCount": 27349,
+    "LastUpdate": "1777513055"
   },
   {
     "Author": "UnknownX",
@@ -77,75 +123,29 @@
   },
   {
     "Author": "UnknownX",
-    "Name": "ReAction",
-    "Punchline": "QoL for the battle system.",
-    "Description": "Improves aspects of the battle system with action stacks (like MOAction) and various QoL settings.",
-    "Changelog": "Added a blacklist for turbo hotbar keybinds",
-    "InternalName": "ReAction",
-    "AssemblyVersion": "1.3.5.1",
+    "Name": "NoClippy",
+    "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
+    "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
+    "Changelog": "Fixed for 7.5 (Thanks to Zeffuro)",
+    "InternalName": "NoClippy",
+    "AssemblyVersion": "0.5.0.24",
     "ApplicableVersion": "any",
     "CategoryTags": [
-      "jobs"
+      "jobs",
+      "utility"
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "",
     "ImageUrls": [
       ""
     ],
-    "DownloadLinkInstall": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
+    "DownloadLinkInstall": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
-    "DownloadCount": 27318,
-    "LastUpdate": "1777513055"
-  },
-  {
-    "Author": "UnknownX",
-    "Name": "Fractionality",
-    "Punchline": "DEPRECATED",
-    "Description": "This plugin is available as an option in ReAction now.",
-    "InternalName": "Fractionality",
-    "AssemblyVersion": "1.0.1.5",
-    "ApplicableVersion": "any",
-    "CategoryTags": [],
-    "DalamudApiLevel": 8,
-    "IconUrl": "",
-    "ImageUrls": [
-      ""
-    ],
-    "DownloadLinkInstall": "https://github.com/UnknownX7/Fractionality/releases/download/v1.0.1.5/latest.zip",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/UnknownX7/Fractionality/releases/download/v1.0.1.5/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/UnknownX7/Fractionality/releases/download/v1.0.1.5/latest.zip",
-    "DownloadCount": 1037,
-    "LastUpdate": "1680237651"
-  },
-  {
-    "Author": "UnknownX",
-    "Name": "DalamudRepoBrowser",
-    "Punchline": "Browse and add third party repositories in an instant",
-    "Description": "An interface for browsing and managing third party repositories.",
-    "Changelog": "",
-    "InternalName": "DalamudRepoBrowser",
-    "AssemblyVersion": "2.0.3.3",
-    "ApplicableVersion": "any",
-    "CategoryTags": [
-      "other"
-    ],
-    "DalamudApiLevel": 9,
-    "IconUrl": "",
-    "ImageUrls": [
-      ""
-    ],
-    "DownloadLinkInstall": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
-    "DownloadCount": 16387,
-    "LastUpdate": "1700166956"
+    "DownloadLinkTesting": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
+    "DownloadCount": 95470,
+    "LastUpdate": "1777510404"
   },
   {
     "Author": "kawaii, NightmareXIV",
@@ -154,7 +154,7 @@
     "Description": "Locks player movement while casting and allows for maximum caster uptime during the course of a fight.",
     "Tags": [],
     "InternalName": "Orbwalker",
-    "DownloadCount": 94865,
+    "DownloadCount": 95012,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -166,6 +166,26 @@
   },
   {
     "Author": "kawaii, NightmareXIV",
+    "Name": "AutoRetainer",
+    "Punchline": "Collect and assign ventures to your retainers from the comfort of your bed.",
+    "Description": "Collect and assign ventures to your retainers from the comfort of your bed.",
+    "Tags": [],
+    "InternalName": "AutoRetainer",
+    "DownloadCount": 2898838,
+    "LastUpdate": 1796944317,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
+    "AssemblyVersion": "4.6.2.32",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- More logging at plugin enabling",
+    "TestingAssemblyVersion": "4.6.2.37",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/24"
+  },
+  {
+    "Author": "kawaii, NightmareXIV",
     "Name": "Avarice",
     "Punchline": "Positional feedback with pixel perfect rear/flank tracking, range indicators, and more.",
     "Description": "Positional feedback with pixel perfect rear/flank tracking, range indicators, and more.",
@@ -173,7 +193,7 @@
       "combat"
     ],
     "InternalName": "Avarice",
-    "DownloadCount": 409651,
+    "DownloadCount": 409746,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -198,7 +218,7 @@
       "convenience"
     ],
     "InternalName": "PandorasBox",
-    "DownloadCount": 1579937,
+    "DownloadCount": 1580999,
     "LastUpdate": 1796753391,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.6/update/latest.zip",
@@ -212,45 +232,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/8"
   },
   {
-    "Author": "kawaii, NightmareXIV",
-    "Name": "AutoRetainer",
-    "Punchline": "Collect and assign ventures to your retainers from the comfort of your bed.",
-    "Description": "Collect and assign ventures to your retainers from the comfort of your bed.",
-    "Tags": [],
-    "InternalName": "AutoRetainer",
-    "DownloadCount": 2892762,
-    "LastUpdate": 1796944317,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
-    "AssemblyVersion": "4.6.2.32",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- More logging at plugin enabling",
-    "TestingAssemblyVersion": "4.6.2.36",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.36/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/24"
-  },
-  {
-    "Author": "Chalkos, NightmareXIV",
-    "Name": "Marketbuddy",
-    "Punchline": "Less clicks, more gil!",
-    "Description": "Helper for your day-to-day market operations.",
-    "Tags": [
-      "marketboard"
-    ],
-    "InternalName": "Marketbuddy",
-    "DownloadCount": 26852,
-    "LastUpdate": 1777575334,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
-    "AssemblyVersion": "0.2.4.2",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- 7.5",
-    "IconUrl": "https://puni.sh/api/plugins/icon/131"
-  },
-  {
     "Author": "the Puni.sh Quest Squad",
     "Name": "Questionable",
     "Punchline": "A tiny quest helper plugin.",
@@ -262,7 +243,7 @@
       "utility"
     ],
     "InternalName": "Questionable",
-    "DownloadCount": 2667616,
+    "DownloadCount": 2668222,
     "LastUpdate": 1795215779,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.64/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.64/update/latest.zip",
@@ -270,10 +251,29 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "- Fix seasonal ipc trying to do completed seasonal quests - Kage",
-    "TestingAssemblyVersion": "16.0.0.33",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/94/Questionable/versions/16.0.0.33/install/testing.zip",
+    "TestingAssemblyVersion": "16.0.0.34",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/94/Questionable/versions/16.0.0.34/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/94"
+  },
+  {
+    "Author": "Chalkos, NightmareXIV",
+    "Name": "Marketbuddy",
+    "Punchline": "Less clicks, more gil!",
+    "Description": "Helper for your day-to-day market operations.",
+    "Tags": [
+      "marketboard"
+    ],
+    "InternalName": "Marketbuddy",
+    "DownloadCount": 26897,
+    "LastUpdate": 1777575334,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
+    "AssemblyVersion": "0.2.4.2",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- 7.5",
+    "IconUrl": "https://puni.sh/api/plugins/icon/131"
   },
   {
     "Author": "Det, croizat",
@@ -285,7 +285,7 @@
       "Fishing"
     ],
     "InternalName": "AutoHook",
-    "DownloadCount": 3172057,
+    "DownloadCount": 3174821,
     "LastUpdate": 1797009567,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.6/update/latest.zip",
@@ -299,35 +299,13 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/47"
   },
   {
-    "Author": "Taurenkey, Gid, NightmareXIV",
-    "Name": "LazyLoot",
-    "Punchline": "Dungeon Loot but Lazy.",
-    "Description": "Roll command with various arguments need | needonly | greed | pass | passall. \nChat and Toast output and delay for rolling.",
-    "Tags": [
-      "plugin",
-      "loot",
-      "utility",
-      "other"
-    ],
-    "InternalName": "LazyLoot",
-    "DownloadCount": 260488,
-    "LastUpdate": 1796753221,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
-    "AssemblyVersion": "5.4.0.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Update UI theme",
-    "IconUrl": "https://puni.sh/api/plugins/icon/9"
-  },
-  {
     "Author": "daemitus, croizat",
     "Name": "Yes Already",
     "Punchline": "Clicks Yes in various dialogs you've specified.",
     "Description": "Tired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).",
     "Tags": [],
     "InternalName": "YesAlready",
-    "DownloadCount": 1652890,
+    "DownloadCount": 1653182,
     "LastUpdate": 1795731283,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.8.0/update/latest.zip",
@@ -341,6 +319,28 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/26"
   },
   {
+    "Author": "Taurenkey, Gid, NightmareXIV",
+    "Name": "LazyLoot",
+    "Punchline": "Dungeon Loot but Lazy.",
+    "Description": "Roll command with various arguments need | needonly | greed | pass | passall. \nChat and Toast output and delay for rolling.",
+    "Tags": [
+      "plugin",
+      "loot",
+      "utility",
+      "other"
+    ],
+    "InternalName": "LazyLoot",
+    "DownloadCount": 260842,
+    "LastUpdate": 1796753221,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
+    "AssemblyVersion": "5.4.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- Update UI theme",
+    "IconUrl": "https://puni.sh/api/plugins/icon/9"
+  },
+  {
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "Punchline": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
@@ -351,7 +351,7 @@
       "pvp"
     ],
     "InternalName": "WrathCombo",
-    "DownloadCount": 1319586,
+    "DownloadCount": 1319977,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -377,7 +377,7 @@
       "pilgrim's traverse"
     ],
     "InternalName": "Palantir",
-    "DownloadCount": 27650,
+    "DownloadCount": 27703,
     "LastUpdate": 1794057617,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
@@ -388,27 +388,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/169"
   },
   {
-    "Author": "Taurenkey, Kage, NightmareXIV",
-    "Name": "Saucy",
-    "Punchline": "When working for MGP is too much effort.",
-    "Description": "Automates certain Gold Saucer mini-games.",
-    "Tags": [
-      "gold saucer",
-      "mgp",
-      "automation"
-    ],
-    "InternalName": "Saucy",
-    "DownloadCount": 1318454,
-    "LastUpdate": 1797112281,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.1.3/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.1.3/update/latest.zip",
-    "AssemblyVersion": "2.2.1.3",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "fix jumbo cactpot",
-    "IconUrl": "https://puni.sh/api/plugins/icon/7"
-  },
-  {
     "Author": "Taurenkey, kawaii, NightmareXIV",
     "Name": "Artisan",
     "Punchline": "A 'simple' crafting plugin.",
@@ -417,7 +396,7 @@
       "crafting"
     ],
     "InternalName": "Artisan",
-    "DownloadCount": 6481472,
+    "DownloadCount": 6488283,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -431,6 +410,27 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/6"
   },
   {
+    "Author": "Taurenkey, Kage, NightmareXIV",
+    "Name": "Saucy",
+    "Punchline": "When working for MGP is too much effort.",
+    "Description": "Automates certain Gold Saucer mini-games.",
+    "Tags": [
+      "gold saucer",
+      "mgp",
+      "automation"
+    ],
+    "InternalName": "Saucy",
+    "DownloadCount": 1326801,
+    "LastUpdate": 1797204435,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.2.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.2.0/update/latest.zip",
+    "AssemblyVersion": "2.2.2.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- Chocobo Racing: no longer checks your keybinds, so it also races when yours use modifier keys\n- Chocobo Racing: much better steering, and it now accepts the pop-up for every track\n- Chocobo Racing: runs races with rewards by default\n- New: Doman Mahjong is now available to everyone\n- GATE runner: can race chocobos or play Doman Mahjong between GATEs (new, please report problems)\n- Mini Cactpot: no longer gets in the way of YesAlready\n- General fixes and small improvements",
+    "IconUrl": "https://puni.sh/api/plugins/icon/7"
+  },
+  {
     "Author": "NightmareXIV",
     "Name": "Splatoon",
     "Punchline": "Scriptable overlay engine for drawing mechanics, markers, and indicators in real-time",
@@ -440,7 +440,7 @@
       "Accessibility"
     ],
     "InternalName": "Splatoon",
-    "DownloadCount": 2396457,
+    "DownloadCount": 2396622,
     "LastUpdate": 1793070912,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/update/latest.zip",
@@ -468,7 +468,7 @@
     "Punchline": "Various tools to debug things.",
     "AcceptsFeedback": true,
     "Changelog": "- Fixed: The Address Inspector was not resolving types correctly.",
-    "DownloadCount": 204,
+    "DownloadCount": 223,
     "LastUpdate": 1796916848,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/HaselDebug/releases/download/v1.76.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/HaselDebug/releases/download/v1.76.3/latest.zip"
@@ -581,7 +581,7 @@
     "Punchline": "A collection of quality of life tweaks.",
     "AcceptsFeedback": true,
     "Changelog": "Update for Patch 7.58 HotFix 1.",
-    "DownloadCount": 9926,
+    "DownloadCount": 10116,
     "LastUpdate": 1796126805,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip"
@@ -602,7 +602,7 @@
     "Punchline": "A little helper for Levequests.",
     "AcceptsFeedback": true,
     "Changelog": "- Added: You can now click on the group header in the Type filter to filter for either all Fieldcraft, Tradecraft or Grand Company Leves.\n- Added: When GatherBuddy is installed, the Queue and Recipe Tree now display GatherBuddys tooltip on fish and spearfish, including info about the Bait, Time and Weather restrictions and the next uptimes.  \n  - Please note that GatherBuddy uses the client language, not Dalamuds UI language like LeveHelper. It's out of my control.\n- Fixed: Some gatherables did not show up in the Queue.\n\nRegarding the Levemete filter\n\nThe game's database doesn't list which Levemete issues which Levequests and multiple old NPCs also rotate their Levequests when you complete one.\n\nI used to scrape a wiki to gather this data, but two weeks ago, we added Levequest issuer tracking to the Tracky plugin and already have more entries than the wiki provided!\n\nSome entries that I could confirm through another wiki are still missing, so manually added those back in for now.\n\nIf you'd like to help us, please install the Tracky plugin and enable uploads in its settings.\n\nThank you! :)",
-    "DownloadCount": 2153,
+    "DownloadCount": 2164,
     "LastUpdate": 1789065548,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/LeveHelper/releases/download/v2.6.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/LeveHelper/releases/download/v2.6.0/latest.zip"
@@ -1100,7 +1100,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "LastUpdated": 1791948307,
-    "DownloadCount": 64728,
+    "DownloadCount": 64997,
     "DownloadLinkInstall": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkTesting": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkUpdate": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip"
@@ -1112,7 +1112,7 @@
     "Description": "Now for more than crafting!",
     "Tags": [],
     "InternalName": "SomethingNeedDoing",
-    "DownloadCount": 871735,
+    "DownloadCount": 871866,
     "LastUpdate": 1796336787,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/update/latest.zip",
@@ -1133,7 +1133,7 @@
       "tweaks"
     ],
     "InternalName": "Automaton",
-    "DownloadCount": 1186850,
+    "DownloadCount": 1187087,
     "LastUpdate": 1796321246,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.240/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.240/update/latest.zip",
@@ -1152,7 +1152,7 @@
       "glamour"
     ],
     "InternalName": "GlamourLog",
-    "DownloadCount": 69359,
+    "DownloadCount": 69401,
     "LastUpdate": 1795285442,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/update/latest.zip",
@@ -1192,7 +1192,7 @@
     "Description": "Make custom deliveries less annoying by automating the process.",
     "Tags": [],
     "InternalName": "vsatisfy",
-    "DownloadCount": 202911,
+    "DownloadCount": 202991,
     "LastUpdate": 1795646629,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/update/latest.zip",
@@ -1209,7 +1209,7 @@
     "Description": "Automate gathering, workshop assignments, etc.",
     "Tags": [],
     "InternalName": "visland",
-    "DownloadCount": 949911,
+    "DownloadCount": 950049,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -1226,7 +1226,7 @@
     "Description": "Based on ezFauxHollows, but uses known patterns instead of general-purpose solver.",
     "Tags": [],
     "InternalName": "vfaux",
-    "DownloadCount": 100183,
+    "DownloadCount": 100197,
     "LastUpdate": 1777496806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/update/latest.zip",
@@ -1243,11 +1243,11 @@
     "Description": "A bunch of utilities to simplify bosses. Currently supports endwalker content.",
     "Tags": [],
     "InternalName": "BossMod",
-    "DownloadCount": 3021814,
-    "LastUpdate": 1797095599,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.24/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.24/update/latest.zip",
-    "AssemblyVersion": "7.5.8.24",
+    "DownloadCount": 3029334,
+    "LastUpdate": 1797188971,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.25/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.25/update/latest.zip",
+    "AssemblyVersion": "7.5.8.25",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "",
@@ -1268,7 +1268,7 @@
     "Description": "Bot that does fall guys event automatically.",
     "Tags": [],
     "InternalName": "vfallguy",
-    "DownloadCount": 70651,
+    "DownloadCount": 70660,
     "LastUpdate": 1791755090,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/update/latest.zip",
@@ -1285,7 +1285,7 @@
     "Description": "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.",
     "Tags": [],
     "InternalName": "vnavmesh",
-    "DownloadCount": 1993947,
+    "DownloadCount": 1994376,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -1475,13 +1475,13 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.22/latest.zip",
-    "AssemblyVersion": "7.5.8.22",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.22/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.23/latest.zip",
+    "AssemblyVersion": "7.5.8.23",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.23/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.21...7.5.8.22",
-    "DownloadCount": 3699260
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial and fixed issues with the control windows by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1443\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.22...7.5.8.23",
+    "DownloadCount": 3703387
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1514,7 +1514,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.16/latest.zip",
     "TestingAssemblyVersion": "7.5.8.16",
     "Changelog": "## What's Changed\r\n* Core fix ups and post-ARR module fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1416\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.14...7.5.8.15",
-    "DownloadCount": 4097088
+    "DownloadCount": 4098362
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1538,11 +1538,11 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/ATR_Icon.png",
     "Punchline": "Show your actions in real-time.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.3/ActionTimelineReborn.zip",
-    "AssemblyVersion": "7.5.8.3",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.3/ActionTimelineReborn.zip",
-    "Changelog": "## What's Changed\r\n* Cleanup and standardization for UI elements by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/28\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.2...7.5.8.3",
-    "DownloadCount": 47369
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
+    "AssemblyVersion": "7.5.8.4",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
+    "DownloadCount": 47601
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1571,7 +1571,7 @@
     "AssemblyVersion": "7.5.0.3",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-    "DownloadCount": 64425
+    "DownloadCount": 64443
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1603,13 +1603,13 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/GBR_Icon.png",
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.20/latest.zip",
-    "AssemblyVersion": "7.5.8.20",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.20/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.21/latest.zip",
+    "AssemblyVersion": "7.5.8.21",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.21/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.2/GatherbuddyReborn.zip",
     "TestingAssemblyVersion": "7.5.8.2",
-    "Changelog": "## What's Changed\r\n* MInor UI fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/698\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.19...7.5.8.20",
-    "DownloadCount": 1269887
+    "Changelog": "## What's Changed\r\n* Fixes for items that can be gathered and fished, updated RBMT by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/700\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.20...7.5.8.21",
+    "DownloadCount": 1272493
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1635,7 +1635,7 @@
     "AssemblyVersion": "7.5.0.0",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RebornToolbox/releases/download/7.5.0.0/RebornToolbox.zip",
     "Changelog": "## What's Changed\r\n* api15 by @Shiori-Zephyr in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/16\r\n* API 15 compatibility by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RebornToolbox/compare/7.4.5.0...7.5.0.0",
-    "DownloadCount": 32501
+    "DownloadCount": 32518
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1666,7 +1666,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.2.5.3/ZodiacBuddyReborn.zip",
     "TestingAssemblyVersion": "7.2.5.3",
     "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-    "DownloadCount": 27837
+    "DownloadCount": 27861
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1696,11 +1696,11 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/PCR_Icon.png",
     "Punchline": "Shows a member-info overlay alongside party finder listings.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.5/latest.zip",
-    "AssemblyVersion": "7.5.8.5",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.5/latest.zip",
-    "Changelog": "## What's Changed\r\n* Update for tighter rbmt standards, fixes for transparency and clickthrough by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/41\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.4...7.5.8.5",
-    "DownloadCount": 85168
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
+    "AssemblyVersion": "7.5.8.6",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for various fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/42\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.5...7.5.8.6",
+    "DownloadCount": 85671
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1730,11 +1730,11 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/refs/heads/main/IconAssets/NSR_Icon.png",
     "Punchline": "For those who click their own buttons, but sometimes click the wrong ones.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.3/latest.zip",
-    "AssemblyVersion": "7.5.8.3",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.3/latest.zip",
-    "Changelog": "## What's Changed\r\n* UI cleanup and standardization stuff, fixes for RSR IPC by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/8\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.2...7.5.8.3",
-    "DownloadCount": 9927
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
+    "AssemblyVersion": "7.5.8.4",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
+    "DownloadCount": 10072
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1759,11 +1759,11 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/HBR_Icon.png",
     "Punchline": "A buddy for hunts.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.2/latest.zip",
-    "AssemblyVersion": "7.5.8.2",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.2/latest.zip",
-    "Changelog": "## What's Changed\r\n* UI cleanup and standardization by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/2\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.1...7.5.8.2",
-    "DownloadCount": 1195
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.3/latest.zip",
+    "AssemblyVersion": "7.5.8.3",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.3/latest.zip",
+    "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/3\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.2...7.5.8.3",
+    "DownloadCount": 1358
   },
   {
     "Author": "Churin",
@@ -1794,7 +1794,7 @@
     "AssemblyVersion": "1.0.0.8",
     "DownloadLinkUpdate": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip",
     "Changelog": "### chore: update Dalamud API level to 15 in pluginmanifest\r\n\n\n---\n*Assembly version: 1.0.0.8*\n\n\n**Full Changelog**: https://github.com/aventurescence/Understudy/compare/v1.0.0.7...v1.0.0.8",
-    "DownloadCount": 3809
+    "DownloadCount": 3810
   },
   {
     "Author": "Risa and Contributors",
@@ -1985,7 +1985,7 @@
     "AssemblyVersion": "0.8.0.12",
     "TestingAssemblyVersion": "0.8.0.12",
     "ApplicableVersion": "any",
-    "DownloadCount": 2478171,
+    "DownloadCount": 2478594,
     "DalamudApiLevel": 15,
     "TestingDalamudApiLevel": 15,
     "DownloadLinkInstall": "https://github.com/Etheirys/Brio/releases/download/v0.8.0.12/Brio.zip",
@@ -2035,7 +2035,7 @@
     "Description": "A bunch of utilities to simplify multi-boxing, and a IPC broadcaster",
     "Tags": [],
     "InternalName": "MBT",
-    "DownloadCount": 1787,
+    "DownloadCount": 1788,
     "LastUpdate": 1725604589,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/59/MBT/versions/0.0.0.16/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/59/MBT/versions/0.0.0.16/update/latest.zip",
@@ -2104,7 +2104,7 @@
       "mgp"
     ],
     "InternalName": "Chocoholic",
-    "DownloadCount": 7410,
+    "DownloadCount": 7453,
     "LastUpdate": 1778089832,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/update/latest.zip",
@@ -2121,7 +2121,7 @@
     "Description": "Your personal vending machine.",
     "Tags": [],
     "InternalName": "Dropbox",
-    "DownloadCount": 51535,
+    "DownloadCount": 51561,
     "LastUpdate": 1783980806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/update/latest.zip",
@@ -2142,7 +2142,7 @@
       "gpose"
     ],
     "InternalName": "Hyperborea",
-    "DownloadCount": 54817,
+    "DownloadCount": 54854,
     "LastUpdate": 1795988719,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/update/latest.zip",
@@ -2196,7 +2196,7 @@
       "gather n chill"
     ],
     "InternalName": "GatherChill",
-    "DownloadCount": 9297,
+    "DownloadCount": 9409,
     "LastUpdate": 1796605006,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.11/update/latest.zip",
@@ -2217,7 +2217,7 @@
       "Sanctuary"
     ],
     "InternalName": "ExplorersIcebox",
-    "DownloadCount": 55854,
+    "DownloadCount": 55868,
     "LastUpdate": 1779884677,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/update/latest.zip",
@@ -2238,7 +2238,7 @@
       "Gatherers"
     ],
     "InternalName": "ChilledLeves",
-    "DownloadCount": 161469,
+    "DownloadCount": 161683,
     "LastUpdate": 1796734927,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/update/latest.zip",
@@ -2257,7 +2257,7 @@
       "Gatherers"
     ],
     "InternalName": "ICE",
-    "DownloadCount": 1377935,
+    "DownloadCount": 1378152,
     "LastUpdate": 1795218640,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/70/ICE/versions/1.0.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/70/ICE/versions/1.0.0.7/update/latest.zip",
@@ -2283,7 +2283,7 @@
     "Description": "Your personal Henchman doing all the heavy lifting for you!\n\n- A/B Rank Farmer\n- Hunt Logs\n- Hunt Bills\n- Retainer Creation\n- Character Creation\n- Multi Account Trading\n- Multicharacter Ocean Fishing Cycler\n- Chocobokeeps\nand more to come.",
     "Tags": [],
     "InternalName": "Henchman",
-    "DownloadCount": 284963,
+    "DownloadCount": 285229,
     "LastUpdate": 1796936958,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.11/update/latest.zip",
@@ -2300,7 +2300,7 @@
     "Description": "Your personal shopper who will take care of all your currency spendings!\n\nKnightshopper: because even knights deserve a squire for their shopping.",
     "Tags": [],
     "InternalName": "Knightshopper",
-    "DownloadCount": 24573,
+    "DownloadCount": 24749,
     "LastUpdate": 1796995073,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/update/latest.zip",
@@ -2326,7 +2326,7 @@
       "collections"
     ],
     "InternalName": "MogVault",
-    "DownloadCount": 3580,
+    "DownloadCount": 3676,
     "LastUpdate": 1796940240,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.5/update/latest.zip",
@@ -2347,7 +2347,7 @@
       "smartnav"
     ],
     "InternalName": "MappingTheRealm",
-    "DownloadCount": 63288,
+    "DownloadCount": 64006,
     "LastUpdate": 1797083287,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/update/latest.zip",
@@ -2364,7 +2364,7 @@
     "Description": "Better Grand Company Deliveries",
     "Tags": [],
     "InternalName": "Deliveroo",
-    "DownloadCount": 19961,
+    "DownloadCount": 19977,
     "LastUpdate": 1777864065,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/79/Deliveroo/versions/7.5.0.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/79/Deliveroo/versions/7.5.0.2/update/latest.zip",
@@ -2386,7 +2386,7 @@
       "yeet"
     ],
     "InternalName": "ARDiscard",
-    "DownloadCount": 5432,
+    "DownloadCount": 5442,
     "LastUpdate": 1777603212,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/80/ARDiscard/versions/8.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/80/ARDiscard/versions/8.5/update/latest.zip",
@@ -2461,7 +2461,7 @@
       "gearsets"
     ],
     "InternalName": "Gearsetter",
-    "DownloadCount": 41581,
+    "DownloadCount": 41617,
     "LastUpdate": 1777759856,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/update/latest.zip",
@@ -2482,7 +2482,7 @@
       "missions"
     ],
     "InternalName": "Squadronista",
-    "DownloadCount": 9839,
+    "DownloadCount": 9849,
     "LastUpdate": 1778554077,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/update/latest.zip",
@@ -2508,7 +2508,7 @@
       "\"AoE\""
     ],
     "InternalName": "VIWI",
-    "DownloadCount": 45539,
+    "DownloadCount": 45549,
     "LastUpdate": 1780272595,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.62/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.62/update/latest.zip",
@@ -2534,7 +2534,7 @@
       "erdelf"
     ],
     "InternalName": "AutoDuty",
-    "DownloadCount": 2524572,
+    "DownloadCount": 2525119,
     "LastUpdate": 1796443655,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.403/update/latest.zip",
@@ -2567,7 +2567,7 @@
       "erdelf"
     ],
     "InternalName": "FCTracker",
-    "DownloadCount": 7297,
+    "DownloadCount": 7380,
     "LastUpdate": 1797087187,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.44/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.44/update/latest.zip",
@@ -2655,7 +2655,7 @@
       "venture lists"
     ],
     "InternalName": "ARControl",
-    "DownloadCount": 4684,
+    "DownloadCount": 4689,
     "LastUpdate": 1787594633,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/99/ARControl/versions/8.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/99/ARControl/versions/8.7/update/latest.zip",
@@ -2718,7 +2718,7 @@
       "Lifestream"
     ],
     "InternalName": "ActiveVenueFinder",
-    "DownloadCount": 1190,
+    "DownloadCount": 1192,
     "LastUpdate": 1791940244,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/update/latest.zip",
@@ -2766,7 +2766,7 @@
       "Chat"
     ],
     "InternalName": "BlackJackButtler",
-    "DownloadCount": 3537,
+    "DownloadCount": 3539,
     "LastUpdate": 1793650826,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/update/latest.zip",
@@ -2792,7 +2792,7 @@
       "gear"
     ],
     "InternalName": "ThrowCrapOut",
-    "DownloadCount": 355,
+    "DownloadCount": 360,
     "LastUpdate": 1796818610,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.5/update/latest.zip",
@@ -2817,7 +2817,7 @@
       "simulation"
     ],
     "InternalName": "AetherGotchi",
-    "DownloadCount": 22,
+    "DownloadCount": 24,
     "LastUpdate": 1797149144,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
@@ -2832,6 +2832,28 @@
     ]
   },
   {
+    "Author": "Valenth Siveria",
+    "Name": "Greety Greeter",
+    "Punchline": "Let me greet your guests.",
+    "Description": "Tells defined messages to guests entering a specific area. Keeps track of guests and does not tell twice.",
+    "Tags": [
+      "greeting",
+      "tell",
+      "venue",
+      "guest"
+    ],
+    "InternalName": "GreetyGreeter",
+    "DownloadCount": 2,
+    "LastUpdate": 1797185819,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/194/GreetyGreeter/versions/1.0.0.0/update/latest.zip",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "",
+    "IconUrl": "https://puni.sh/api/plugins/icon/194"
+  },
+  {
     "Author": "xan_0",
     "Name": "Cope, Seethe, Meld",
     "Punchline": "Why would you make a plugin for something you do once or twice an expansion?",
@@ -2841,7 +2863,7 @@
       "automation"
     ],
     "InternalName": "CopeSeetheMeld",
-    "DownloadCount": 6972,
+    "DownloadCount": 6974,
     "LastUpdate": 1783019821,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/69/CopeSeetheMeld/versions/0.0.3.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/69/CopeSeetheMeld/versions/0.0.3.1/update/latest.zip",
@@ -2866,7 +2888,7 @@
       "dungeon"
     ],
     "InternalName": "NecroLens",
-    "DownloadCount": 78662,
+    "DownloadCount": 78675,
     "LastUpdate": 1777738526,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/update/latest.zip",
@@ -2912,7 +2934,7 @@
     "Description": "Advanced inventory management with safety filters and auto-discard",
     "Tags": [],
     "InternalName": "wahventory",
-    "DownloadCount": 66211,
+    "DownloadCount": 66223,
     "LastUpdate": 1795628461,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.11/update/latest.zip",
@@ -2928,7 +2950,7 @@
     "Description": "Jumping Puzzle Directory for the Strange Housing Discord",
     "Tags": [],
     "InternalName": "WahJumps",
-    "DownloadCount": 3691,
+    "DownloadCount": 3696,
     "LastUpdate": 1791139742,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.2/update/latest.zip",
@@ -2950,14 +2972,14 @@
       "utility"
     ],
     "InternalName": "PluginPresetManager",
-    "DownloadCount": 1083,
-    "LastUpdate": 1785017411,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/1.0.7.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/1.0.7.0/update/latest.zip",
-    "AssemblyVersion": "1.0.7.0",
+    "DownloadCount": 1114,
+    "LastUpdate": 1797209840,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/update/latest.zip",
+    "AssemblyVersion": "20.0.0.3",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": ""
+    "Changelog": "  - Use for all: one button makes your Always On list the login default for every character\n  - Set a login default for all characters in Settings\n  - Move all to Shared: share a character's whole always on list at once\n  - Plugins stay as they are after Data Center travel (can be turned off in Settings)\n  - New look\n  - Bug fixes"
   },
   {
     "Author": "wah",
@@ -2990,7 +3012,7 @@
       "quality of life"
     ],
     "InternalName": "RepairDeez",
-    "DownloadCount": 457,
+    "DownloadCount": 459,
     "LastUpdate": 1793364938,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/175/RepairDeez/versions/20.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/175/RepairDeez/versions/20.0.0.6/update/latest.zip",
@@ -3011,7 +3033,7 @@
       "travel"
     ],
     "InternalName": "BstHelper",
-    "DownloadCount": 1609,
+    "DownloadCount": 1614,
     "LastUpdate": 1789231486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/176/BstHelper/versions/0.1.7.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/176/BstHelper/versions/0.1.7.0/update/latest.zip",
@@ -3033,14 +3055,14 @@
       "utility"
     ],
     "InternalName": "WahTools",
-    "DownloadCount": 23940,
-    "LastUpdate": 1796928017,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.92/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.92/update/latest.zip",
-    "AssemblyVersion": "20.0.0.92",
+    "DownloadCount": 24763,
+    "LastUpdate": 1797210514,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.94/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.94/update/latest.zip",
+    "AssemblyVersion": "20.0.0.94",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "**Fish page**\n- Shrunk the UI down to be more compact\n\n**Ocean**\n- Whole voyage in one easier list, with achievement progress\n- Removed two stands at the back of the boat\n\n**Fishing**\n- New casting spots at The Pappus Tree\n- Fixed the bait Make button\n\n**Gardening**\n- New Glazenut loop template (not tested yet)\n- Garden trips teleport to your estate\n\n**Other**\n- Catch sharing now also shares monsters and gathering points",
+    "Changelog": "**Fishing**\n- Fixed issues with the dry cast counter\n\n**Buying and scrips**\n- Hi Cordials are now bought last\n- Added French, German and Japanese menu names for the scrip vendor\n- Running out of scrips partway now shows how many you got\n- Fixed the scrip cap warning during turn ins\n\n**Gardening**\n- Added an optional alert for when a garden needs tending (off by default, on the Alerts page)\n- Click an item name to copy it\n\n\n\n",
     "IconUrl": "https://puni.sh/api/plugins/icon/180"
   },
   {
@@ -3055,7 +3077,7 @@
       "ui"
     ],
     "InternalName": "wahbuttons",
-    "DownloadCount": 279,
+    "DownloadCount": 281,
     "LastUpdate": 1795927125,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.4/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.4/update/latest.zip",
@@ -3068,7 +3090,7 @@
     "Author": "Zeffuro",
     "Name": "NativeMeters",
     "InternalName": "NativeMeters",
-    "AssemblyVersion": "1.1.0.1",
+    "AssemblyVersion": "1.1.0.2",
     "Description": "Native DPS Meters for Final Fantasy XIV, still in beta and may be subject to change.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -3097,11 +3119,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Zeffuro/NativeMeters/master/Media/icon.png",
     "Punchline": "Meters that feel like part of the game. Who needs ImGui when you have AtkNodes?",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.1/latest.zip",
-    "DownloadCount": 2517.0,
-    "LastUpdated": 1795165913
+    "DownloadLinkInstall": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Zeffuro/NativeMeters/releases/download/1.1.0.2/latest.zip",
+    "DownloadCount": 2518.0,
+    "LastUpdated": 1797225736
   },
   {
     "DownloadCount": 72.0,
@@ -3143,7 +3165,7 @@
       "Cutscene"
     ],
     "InternalName": "Skippy",
-    "DownloadCount": 9617,
+    "DownloadCount": 10239,
     "LastUpdate": 1797171315,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/update/latest.zip",
@@ -3175,7 +3197,7 @@
       "AbilityFix"
     ],
     "InternalName": "CatTweaks",
-    "DownloadCount": 298,
+    "DownloadCount": 333,
     "LastUpdate": 1797146256,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.5.2.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.5.2.0/update/latest.zip",
@@ -3264,7 +3286,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 518,
+    "DownloadCount": 520,
     "RepoTitle": "XA",
     "SourceRepoName": "Aethertek-Plugin-Manager",
     "SourceRepoUrl": "https://github.com/xa-io/Aethertek-Plugin-Manager"
@@ -3292,7 +3314,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Database/releases/download/v0.0.0.51/latest.zip",
     "LastUpdate": 1795835563,
     "Changelog": "v0.0.0.51 release of XA-Database",
-    "DownloadCount": 5333,
+    "DownloadCount": 5340,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Database",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Database"
@@ -3319,7 +3341,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.78/latest.zip",
     "LastUpdate": 1796597186,
     "Changelog": "v0.0.0.78 release of XA Slave.",
-    "DownloadCount": 11259,
+    "DownloadCount": 11271,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Slave",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Slave"
@@ -3373,7 +3395,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.13/latest.zip",
     "LastUpdate": 1797083441,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 335,
+    "DownloadCount": 341,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Zod",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Zod"
@@ -3382,7 +3404,7 @@
     "Author": "McVaxius",
     "Name": "God Mod Companion",
     "InternalName": "BMRVariantLoader",
-    "AssemblyVersion": "3.3.1.30",
+    "AssemblyVersion": "3.3.1.35",
     "Description": "Encounter additions, Praetorium timelines, bundled cooldown plans and GMC's own AethertekUI encounter browser. Enable either GodMod or BossModReborn; GMC selects the active backend and its matching bundled module pack, preferring GodMod if both are active. Enable only one backend because they share native IPC names. Each backend retains its native settings, autorotation and AI windows; GMC does not inject their UI. Includes RotationSolverReborn-derived PvP rotations (LGPL-3.0-or-later); component licenses are in Notices.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -3398,10 +3420,10 @@
     "LoadPriority": -100,
     "Punchline": "Experimental encounters, plans and tools for GodMod or BossModReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.3.1.30/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.3.1.30/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.3.1.35/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.3.1.35/latest.zip",
     "DownloadCountBasis": "bmr-package-v1",
-    "DownloadCount": 6293,
+    "DownloadCount": 6474,
     "RepoTitle": "Dhog",
     "SourceRepoName": "BMRVariantLoader-Public",
     "SourceRepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public"
@@ -3429,7 +3451,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 13138,
+    "DownloadCount": 13210,
     "RepoTitle": "Dhog",
     "SourceRepoName": "FrenRider",
     "SourceRepoUrl": "https://github.com/McVaxius/FrenRider"
@@ -3474,7 +3496,7 @@
     "IsTestingExclusive": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/LootGoblin/master/LootGoblin/images/icon.png",
-    "DownloadCount": 14536,
+    "DownloadCount": 14639,
     "RepoTitle": "Dhog",
     "SourceRepoName": "LootGoblin",
     "SourceRepoUrl": "https://github.com/McVaxius/LootGoblin"
@@ -3494,15 +3516,15 @@
       "tomes",
       "aethertek"
     ],
-    "AssemblyVersion": "4.3.0.3",
+    "AssemblyVersion": "4.3.0.4",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/MOGTOME/master/MOGTOME/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/McVaxius/MOGTOME/releases/download/v4.3.0.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/MOGTOME/releases/download/v4.3.0.3/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/MOGTOME/releases/download/v4.3.0.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/MOGTOME/releases/download/v4.3.0.4/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 10555,
+    "DownloadCount": 10665,
     "RepoTitle": "Dhog",
     "SourceRepoName": "MOGTOME",
     "SourceRepoUrl": "https://github.com/McVaxius/MOGTOME"
@@ -3535,7 +3557,7 @@
     "IsTestingExclusive": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/VERMAXION/master/VERMAXION/images/icon.png",
-    "DownloadCount": 12265,
+    "DownloadCount": 12298,
     "RepoTitle": "Dhog",
     "SourceRepoName": "VERMAXION",
     "SourceRepoUrl": "https://github.com/McVaxius/VERMAXION"
@@ -3563,7 +3585,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 3817,
+    "DownloadCount": 3834,
     "RepoTitle": "Dhog",
     "SourceRepoName": "HelloFellowHuman",
     "SourceRepoUrl": "https://github.com/McVaxius/HelloFellowHuman"
@@ -3591,7 +3613,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 2985,
+    "DownloadCount": 2994,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ChocoboColourized",
     "SourceRepoUrl": "https://github.com/McVaxius/ChocoboColourized"
@@ -3618,7 +3640,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/DhogGPT/releases/download/v2.0.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/DhogGPT/releases/download/v2.0.0.21/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DhogGPT/master/DhogGPT/images/icon.png",
-    "DownloadCount": 1612,
+    "DownloadCount": 1615,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DhogGPT",
     "SourceRepoUrl": "https://github.com/McVaxius/DhogGPT"
@@ -3629,7 +3651,7 @@
     "Punchline": "Hide the crowd. Gate rendering. Keep the party.",
     "Description": "An experimental Dalamud utility for weak machines. Hide non-party players, pets, chocobos, and minions while keeping party members and, optionally, your current target visible. Toggle foreground or background no-render modes, bind safety and mode hotkeys, and save or restore the game window position and size. Results vary by system; use All Off to restore normal rendering and visibility.",
     "InternalName": "DPS",
-    "AssemblyVersion": "2.0.0.13",
+    "AssemblyVersion": "4.0.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -3642,10 +3664,10 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadLinkInstall": "https://github.com/McVaxius/DPS/releases/download/v2.0.0.13/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/DPS/releases/download/v2.0.0.13/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.0/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DPS/master/DPS/images/icon.png",
-    "DownloadCount": 3032,
+    "DownloadCount": 3068,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DPS",
     "SourceRepoUrl": "https://github.com/McVaxius/DPS"
@@ -3671,7 +3693,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dheacon/main/dheacon/images/icon.png",
-    "DownloadCount": 1062,
+    "DownloadCount": 1063,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dheacon",
     "SourceRepoUrl": "https://github.com/McVaxius/dheacon"
@@ -3696,7 +3718,7 @@
     "DownloadLinkUpdate": "https://github.com/McVaxius/Krangler/releases/download/v2.0.0.22/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/Krangler/master/Krangler/images/icon.png",
     "ImageUrls": [],
-    "DownloadCount": 1682,
+    "DownloadCount": 1683,
     "RepoTitle": "Dhog",
     "SourceRepoName": "Krangler",
     "SourceRepoUrl": "https://github.com/McVaxius/Krangler"
@@ -3722,7 +3744,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/ChokeAbo/releases/download/v2.0.0.29/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/ChokeAbo/releases/download/v2.0.0.29/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/ChokeAbo/main/ChokeAbo/images/icon.png",
-    "DownloadCount": 2719,
+    "DownloadCount": 2733,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ChokeAbo",
     "SourceRepoUrl": "https://github.com/McVaxius/ChokeAbo"
@@ -3749,7 +3771,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/TTSL/master/TTSL/images/icon.png",
-    "DownloadCount": 1626,
+    "DownloadCount": 1628,
     "RepoTitle": "Dhog",
     "SourceRepoName": "TTSL",
     "SourceRepoUrl": "https://github.com/McVaxius/TTSL"
@@ -3776,7 +3798,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/botology/releases/download/v3.1.0.11/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/botology/releases/download/v3.1.0.11/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/botology/main/botology/images/icon.png",
-    "DownloadCount": 3382,
+    "DownloadCount": 3400,
     "RepoTitle": "Dhog",
     "SourceRepoName": "botology",
     "SourceRepoUrl": "https://github.com/McVaxius/botology"
@@ -3803,7 +3825,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/Coppelia/releases/download/v3.0.0.22/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/Coppelia/releases/download/v3.0.0.22/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/Coppelia/main/Coppelia/images/icon.png",
-    "DownloadCount": 1038,
+    "DownloadCount": 1042,
     "RepoTitle": "Dhog",
     "SourceRepoName": "Coppelia",
     "SourceRepoUrl": "https://github.com/McVaxius/Coppelia"
@@ -3833,7 +3855,7 @@
     "ImageUrls": [
       "https://github.com/McVaxius/footballer/releases/download/v2.0.0.26/preview-1.png"
     ],
-    "DownloadCount": 1046,
+    "DownloadCount": 1053,
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
     "SourceRepoUrl": "https://github.com/McVaxius/footballer"
@@ -3860,7 +3882,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/ADS/releases/download/v2.1.0.7/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/ADS/releases/download/v2.1.0.7/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/ADS/main/ADS/images/icon.png",
-    "DownloadCount": 13814,
+    "DownloadCount": 13881,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ADS",
     "SourceRepoUrl": "https://github.com/McVaxius/ADS"
@@ -3891,7 +3913,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 2600,
+    "DownloadCount": 2609,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dad",
     "SourceRepoUrl": "https://github.com/McVaxius/dad"
@@ -3979,7 +4001,7 @@
     "Author": "WigglyMuffin, CryoTechnic",
     "DalamudApiLevel": 15,
     "Description": "Formerly Questionable.\n\nAutomates quests from accept to turn-in - main scenario, class and job, allied society and side quests.\n\nSmart navigation plans the route across zones using aetherytes, aethernet and transports, then walks you to each objective. Dialogue, interactions and turn-ins are handled for you.",
-    "DownloadCount": 17590,
+    "DownloadCount": 17605,
     "DownloadLinkInstall": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34/latest.zip",
     "DownloadLinkTesting": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34/latest.zip",
@@ -4006,7 +4028,7 @@
     "Author": "WigglyMuffin",
     "DalamudApiLevel": 15,
     "Description": "Uploads your game statistics (such as quest progress, gil, retainer stats) to an InfluxDB or QuestDB instance, making it possible to automatically track your progress through external tools such as Grafana.\n\nOriginally created by Liza Carvelli.",
-    "DownloadCount": 4769,
+    "DownloadCount": 4770,
     "DownloadLinkInstall": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/Influx.png",
@@ -4027,7 +4049,7 @@
     "Author": "MacaronDream, DhogGPT, XA",
     "DalamudApiLevel": 15,
     "Description": "Automated character rotation and quest sequence execution for Questionable.\n\nAutomates multi-character MSQ progression by intelligently switching between characters based on quest completion and level requirements. Features include:\n- Automatic character switching and quest tracking\n- MSQ progression monitoring across all characters\n- Allied Society quest rotation and prioritization\n- Event quest automation with prerequisite checking\n- Chauffeur Mode for following main character through quests\n- Data Center travel automation\n- Stop point configuration for controlled progression\n\nRequired Plugins: Questionable, AutoRetainer",
-    "DownloadCount": 8218,
+    "DownloadCount": 8231,
     "DownloadLinkInstall": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.37/QSTCompanion.zip",
     "DownloadLinkUpdate": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.37/QSTCompanion.zip",
     "IconUrl": "https://raw.githubusercontent.com/MacaronDream/QSTCompanion/main/icon.png",
@@ -4072,13 +4094,13 @@
     ],
     "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.1.1/BozjaSuite-v0.1.1.zip",
     "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.1.1/BozjaSuite-v0.1.1.zip",
-    "TestingAssemblyVersion": "0.7.14.0",
+    "TestingAssemblyVersion": "0.7.17.0",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.7.14-preview/BozjaSuite-v0.7.14-preview.zip",
+    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/BozjaSuite-v0.7.17-preview/BozjaSuite-v0.7.17-preview.zip",
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/BozjaSuite/images/icon.png",
-    "TestingChangelog": "0.7.14, changes since 0.7.9:\n- Relic tab, travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Automation, Castrum Lacus Litore and the Dalriada: the chat messages that mark the prison, wall and ship phases are now also recognized in non-English clients, through their rows in the game data. Not tested in game yet.\n- Relic tab, non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. Not tested in game yet.\n- Spanish client: a skirmish that is up showed \"Up\" in the mini window. The resource keys \"UP\" and \"Up\" collided (resource names ignore case), so the build dropped the Spanish \"Activa\". The mini window and the map label now show it.\n- About 640 lines of unused code removed, most of them relic engine helpers nothing called. No other change in behaviour.\n- Automation, the Dalriada: the engine now walks down the gangplank into the ship after the first stage, uses the Entrance to the Greater Hold after the 4th Legion Colossus Rubricatus and the Entrance to the Fallen Ring after Saunion, and after the Diablo Armament opens its coffer and leaves through the Exit. None of these steps was handled before. It never takes a Star Chaser and stays with the main force.\n- Automation, the Dalriada corridors after Cuchulainn: without a party the engine waits with the main force in the centre until 'Their security system has been disarmed!', and fights only what attacks within 15 yalms of that spot. With a party it goes to the corridor where most of its party members are.\n- Automation, Castrum Lacus Litore first stage: below the wall the engine kept waiting at its spot while the others fought the 4th Legion Helldiver, the boss of the ground group. Once the Helldiver is pulled, the engine now fights it. Brionac on the wall is still left alone.\n- Automation, prison: after its own branch the engine now waits for the other minibosses before the door, where the 4th Legion Scorpion spawns, instead of in the centre of the hall.\n- Automation, prison: without a party the engine always took the NW branch, because the branches are handed out by party order. A player without a party now takes the branch with the fewest players near its entrance, a random one among equals.",
+    "TestingChangelog": "0.7.17, changes since 0.7.12:\n- Automation, trials: a trial package is now issued for one character. The locked Automation tab shows that character's trial code with a Copy button; send it when you ask for a trial. On another character the package does not load, and if you switch characters while it runs, the automation stops and chat says why. Packages without an end date work as before. 0.7.16 bound trials to the game account instead, but since patch 7.2 the game shows each character a different account id, so that check could not work.\n- Automation, access: an access package can now carry an end date, for trials. The Automation tab shows when it ends, chat warns an hour and ten minutes before, and at the end the automation stops and the tab says the trial ended. The date is checked against the game server's clock, so changing the PC clock or skipping plugin updates does not move it. Packages without an end date work as before.\n- Relic tab, travel in Radz-at-Han: attuning the city's last aethernet shard opens a talk window (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han\") that waits for a click, and the trip to Gerolt stopped there. The trip now clicks through it.\n- Relic tab, travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Automation, Castrum Lacus Litore and the Dalriada: the chat messages that mark the prison, wall and ship phases are now also recognized in non-English clients, through their rows in the game data. Not tested in game yet.\n- Relic tab, non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. Not tested in game yet.",
     "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.14 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 407,
+    "DownloadCount": 417,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "BozjaSuite",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -4109,7 +4131,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/ZodiacHelper/images/icon.png",
     "TestingChangelog": "0.9.26, changes since 0.9.21:\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: the menus 0.9.24 left in English now work too. G'jusana's book menu (the exchange entry, the four sets with their count, which reads \"[2/3]\" in German, and the paladin's swords and shields), the levemete menu (battlecraft and the three Grand Company entries) and the Zenith list at Jalzahn's furnace are read from the game data in the client language. Checked against the German menus recorded in game; the runs themselves are not tested yet.\n- Non-English clients: purchase confirmations, the menus of Jalzahn and Remon, Hubairtin and the sphere scrolls, the materia melder, the book discard confirmation, gil vendor purchases, repairs and the \"Battlecraft\" entry of the leve menu are now read from the game data in the client language. They matched only the English text, so a German client stopped at them (reported by a German tester). Still English only: the Trials of the Braves exchange menu, the Grand Company leve menu and the leve check by description, and the \" Zenith\" item list of Jalzahn; in another language those stop with the menu dumped to /xllog. Not tested in game yet.\n- Mini window: Stop now also stops the Grand Company exchange, repairs and the market board buyer. They kept running after Stop.\n- Status table: the [ach] legend is gone. The Zodiac weapons have no per-weapon achievements, so that mark never showed.\n- About 380 lines of unused code removed. No other change in behaviour.\n- Light farm from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\nNot tested in game yet.",
     "Changelog": "0.9.1, changes since 0.9.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.9.26 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 1536,
+    "DownloadCount": 1551,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "ZodiacHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -4139,7 +4161,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/AnimaHelper/images/icon.png",
     "TestingChangelog": "0.7.62, changes since 0.7.57:\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. The Special Arms shop is now found by its full shop name, and the menu of Ulan works in other languages. Not tested in game yet.\n- About 300 lines of unused code removed. No change in behaviour.\n- Wait for the duties in the inn room: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- FATE farm (luminous crystals): newer BossMod Reborn builds have a \"Positional only\" movement mode, in which the AI neither dodges nor follows targets, so the player stood still in the FATE. The plugin now sets the movement mode to Full while the farm runs and gives your setting back after; builds without the setting are left alone.\nNot tested in game yet: all of the above.",
     "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.62 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 599,
+    "DownloadCount": 610,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "AnimaHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -4169,7 +4191,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/MandervilleHelper/images/icon.png",
     "TestingChangelog": "0.7.4, changes since 0.6.46:\n- Generational Bonding after its duty: the quest asks you to speak with Brandihild again, but with a different Brandihild (1044760) about 60 yalms from the first one. WigglyQuest kept looking for the first one (1044762), which is gone after the duty, and stopped after 4 minutes with \"RetryStep limit exceeded\" (TEST1). When WigglyQuest stops on a quest, the plugin now looks for an NPC of that quest in view with the quest marker over its head, talks to it, and starts the quest again. It tries twice per quest.\n- City aethernet: attuning the last shard of Radz-at-Han opens a message (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han...\") that waits for a click. The trip to Gerolt waited behind it with \"Attuning to the aethernet shard...\" and never went on (TEST1, Make It a Manderville). The trip now clicks it through.\n- Underwater quest steps: in The Palace of Lost Souls, WigglyQuest stopped with \"Pathfinding failed\" between Tamamizu and Sui-no-Sato, because it asked vnavmesh for a path on the sea floor and its waypoints in open water have no floor (0.7.1 tester log). While the player is diving and WigglyQuest stops, the plugin now swims to the quest's spot for the current step with a vnavmesh flight path and starts the quest again once there, out of the water, or after 3 minutes. It tries 3 times per quest.\n- 0.7.1 stopped The Palace of Lost Souls itself with \"Flying is locked in The Ruby Sea ... Unlock flying there first: The Palace of Lost Souls\". A quest that gives the missing aether current and is already being done no longer counts as missing.\n- Standing still underwater for 8 s no longer counts as hovering on the mount: at the exit of Shisui of the Violet Tides it stopped WigglyQuest 3 times in 24 s.\n- Quests that need flying: WigglyQuest stopped with \"Pathfinding failed\" in Of Wolves and Gentlemen (The Ruby Sea) when flying there was still locked, because the aether current from the main scenario quest \"The Palace of Lost Souls\" was missing (tester, 0.7.0). When WigglyQuest stops on a quest whose zone has flying locked, the plugin now does the missing aether current quests first through WigglyQuest (with their duty, Shisui of the Violet Tides here), then starts the quest again. If field aether currents are missing too, the run stops with a message that names the zone, the quests and how many field currents are left. Not tested in game yet.\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase. Not tested yet: the underwater swim.",
     "Changelog": "0.7.0, changes since 0.6.42:\n- 0.7.0 is also the new release build, the first since 0.1.0: the release channel now gets the same plugin as testing, with every fix since 0.1.0. Testing builds keep coming first; to get them, see the plugin description.\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. This covers the \"Adjust the attributes\" option and the attribute confirmation too. Not tested in game yet.\n- About 200 lines of unused code removed. No change in behaviour.\n- Poetics runs from the inn: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- Gentlemen at Heart (stage 4 unlock): WigglyQuest stopped at \"Duty - The Gilded Araya\" and waited for the player, since AutoDuty has no path for that trial (tester, 0.6.42). When WigglyQuest stands still for 20 s at a Duty Finder duty of the quest that is open and not cleared yet, the plugin now stops it, runs the duty itself unsynced (Trial mode, through DAD or AutoDuty, as ZodiacHelper does for its trials) and starts the quest again after the clear. The Gilded Araya allows an undersized party, so it can be run unsynced.\nTested in game: the stat choice and its confirmation, the Poetics runs and the Jubrunnah purchase, The Gilded Araya run of 0.6.43 (cleared, but it took 22 minutes) and the second inn trip of 0.6.42. Not tested yet: the 0.6.42 Generational Bonding fixes and the inn pick.",
-    "DownloadCount": 378,
+    "DownloadCount": 383,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "MandervilleHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -4199,7 +4221,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Kyuuso/dalamud-plugins/main/plugins/PhantomHelper/images/icon.png",
     "TestingChangelog": "0.7.41, changes since 0.7.36:\n- Travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. Still English only: the bicolor gemstone shop of Rral Wuruq, which has no name in the game data; in another language the run stops there with the menu dumped to /xllog. Not tested in game yet.\n- About 240 lines of unused code removed. No change in behaviour.\n- Wait for the duties in the inn room: the inn is now picked by the plugin: only a city whose aetheryte and inn aethernet shard are both attuned, the city the player is in first, and another such city on the second try. With no choice given, Lifestream took the cheapest teleport whether or not that shard was attuned: from Radz-at-Han, which has no inn, the trip ended in Limsa Lominsa with \"Destination could not be found\", and the next day it timed out by the aethernet (MandervilleHelper tester, 2026-12-09).\n- Occult Crescent farm: newer BossMod Reborn builds have a \"Positional only\" movement mode, in which the AI neither dodges nor follows targets, so the player stood still in the fight. The plugin now sets the movement mode to Full while the farm runs and gives your setting back after; builds without the setting are left alone.\nNot tested in game yet: all of the above.",
     "Changelog": "0.1.1, changes since 0.1.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 0.7.41 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 516,
+    "DownloadCount": 530,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "PhantomHelper",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -4233,11 +4255,11 @@
     "AssemblyVersion": "2.2.1.0",
     "DownloadLinkInstall": "https://github.com/Kyuuso/dalamud-plugins/releases/download/EurekaSuite-v2.2.1/EurekaSuite-v2.2.1.zip",
     "DownloadLinkUpdate": "https://github.com/Kyuuso/dalamud-plugins/releases/download/EurekaSuite-v2.2.1/EurekaSuite-v2.2.1.zip",
-    "TestingAssemblyVersion": "2.9.25.0",
-    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/EurekaSuite-v2.9.25-preview/EurekaSuite-v2.9.25-preview.zip",
-    "TestingChangelog": "2.9.25, changes since 2.9.20:\n- /bfe and /bunnies now hand any argument the suite does not use itself to the access package. Before, an unknown argument only opened the Bunny Fate Engine tab, so the package's new /bfe nm command never reached it. /bfe config, /bfe with no argument and the locked tab work as before.\n- Bunny Fate Engine (access package for 2.9.25): first NM mode (Bunnies / NMs selector, or /bfe nm anemos, pagos, pyros, hydatos). It waits at an aethernet shard, picks an NM FATE that is up in your level range, hops between Eureka's aethernet shards when that saves a long ride, and holds at the FATE edge with the AI off. It fights only after another player pulled the NM; it never pulls and never writes in chat. Pull times shouted in /shout or /yell show next to the held NM. Not tested through a full train yet.\n- Relic tab, travel in cities: attuning a city's last aethernet shard opens a Talk window (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han...\") and the trip waited on it. The trip now clicks through it.\n- Relic tab, travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.\n- Relic tab, non-English clients: buttons, NPC menus, talk prompts, \"Skip cutscene?\", purchase and repair confirmations and shop lists are now read from the game data in the client language. The runs matched only the English text, so a German client never pressed \"Annehmen\" (Accept) and stopped at the first menu (reported by a German tester). When an errand buys an item, the menu also looks for the names of that NPC's shops that sell it. English clients behave as before. Not tested in game yet.\n- Relic tab, Main: stages done by achievement show as [ach], and the next step and the totals count them. Start skips a job whose achieved stage weapon is elsewhere. Same change as Bozja Suite 0.7.8.\n- Appearance: the Reset button stayed in English in every other language. The resource keys \"RESET\" and \"Reset\" collided (resource names ignore case), so the build dropped every translation of \"Reset\". It is translated again.\n- Bunny module: the AutoRetainer option (Enable Retainer Support, off by default), which left Eureka to resend retainers at the Kugane summoning bell, is removed. Ask on Discord if you used it.\n- About 1500 lines of unused code removed. No other change in behaviour.\n- Appearance: the colour picker now offers the AethertekUI 0.3.8 styles. Auto (the accent theme from before), Picker (your own background, control and text colours), LCARS, Glassmorphism, Spatial and Cyberpunk, each with its own colours. It opens from the colour button in the header and from Settings.\n- Glassmorphism: the main window and bunny timer backgrounds can show animated waves, lights or an image of your choice, blurred to the strength you set. The animated backgrounds can be paused for screenshots.\n- Appearance: cards and buttons take the frame and buttons of the chosen style when it is LCARS, Glassmorphism, Spatial or Cyberpunk.\n- Settings, Appearance: new Reduce motion, Control sounds (off by default) and Highlight contrast options. The tab now uses the standard AethertekUI layout.\n- AethertekUI updated from a build before 0.3.2 to 0.3.8 (rendering and memory fixes in the shared UI library). The package now also carries Glasswork, the MIT-licensed library behind the Glassmorphism backgrounds, with its license notice.",
+    "TestingAssemblyVersion": "2.9.28.0",
+    "DownloadLinkTesting": "https://github.com/Kyuuso/dalamud-plugins/releases/download/EurekaSuite-v2.9.28-preview/EurekaSuite-v2.9.28-preview.zip",
+    "TestingChangelog": "2.9.28, changes since 2.9.23:\n- Bunny Fate Engine, trials: a trial package is now issued for one character. The locked Bunny Fate Engine tab shows that character's trial code with a Copy button; send it when you ask for a trial. On another character the package does not load, and if you switch characters while it runs, the bunny automation stops and chat says why. Packages without an end date work as before. 2.9.27 bound trials to the game account instead, but since patch 7.2 the game shows each character a different account id, so that check could not work.\n- Bunny Fate Engine, access: an access package can now carry an end date, for trials. The Bunny Fate Engine tab shows when it ends, chat warns an hour and ten minutes before, and at the end the bunny automation stops and the tab says the trial ended. The date is checked against the game server's clock, so changing the PC clock or skipping plugin updates does not move it. Packages without an end date work as before.\n- Bunny Fate Engine (access package for 2.9.26, the same NM code as package 2.9.25.2): the NMs view has an NM support card that lists which Eureka NMs BossMod Reborn has modules for and exports an NM report, and NM fights are also recorded outside bunny runs. While waiting for an NM the engine holds next to the players already waiting (mounted players do not count), stays unsynced with /levelsync off and pauses LootGoblin's Auto Sync FATE. The BossMod AI no longer walks towards an NM nobody has pulled. When that NM keeps targeting you, the engine moves to a target away from it, nearest first, and fights back in place only where that is safe.\n- /bfe and /bunnies now hand any argument the suite does not use itself to the access package. Before, an unknown argument only opened the Bunny Fate Engine tab, so the package's new /bfe nm command never reached it. /bfe config, /bfe with no argument and the locked tab work as before.\n- Bunny Fate Engine (access package for 2.9.25): first NM mode (Bunnies / NMs selector, or /bfe nm anemos, pagos, pyros, hydatos). It waits at an aethernet shard, picks an NM FATE that is up in your level range, hops between Eureka's aethernet shards when that saves a long ride, and holds at the FATE edge with the AI off. It fights only after another player pulled the NM; it never pulls and never writes in chat. Pull times shouted in /shout or /yell show next to the held NM. Not tested through a full train yet.\n- Relic tab, travel in cities: attuning a city's last aethernet shard opens a Talk window (\"You have attuned yourself to all the Aethernet shards in Radz-at-Han...\") and the trip waited on it. The trip now clicks through it.\n- Relic tab, travel in cities: the trip now takes the aethernet when that saves a long walk, even when you are not standing at a crystal. It goes to the aetheryte or shard nearest you, attunes it if you have not, and hops to the shard nearest the NPC. A shard next to the NPC that you have not attuned is attuned on the way, so the next trip can hop. Before, the hop only happened right after a teleport and next to a crystal, and the city's own aetheryte never counted: in Radz-at-Han the trip from Jubrunnah to Gerolt ran 193 yalms with the aetheryte 27 yalms away. If something goes wrong at a shard, the trip walks on. Not tested in game yet.",
     "Changelog": "2.2.1, changes since 2.2.0:\n- Once per game session, a little after you log in, a chat line says how to switch to the testing builds. They get fixes and new features several times a week (testing is at 2.9.24 now), while this release build is updated only now and then. Nothing else changed in this build.",
-    "DownloadCount": 774,
+    "DownloadCount": 785,
     "RepoTitle": "Kyuuso",
     "SourceRepoName": "EurekaSuite-releases",
     "SourceRepoUrl": "https://github.com/Kyuuso/dalamud-plugins"
@@ -4286,7 +4308,7 @@
       "モグポスト"
     ],
     "InternalName": "Mogmail",
-    "DownloadCount": 3861,
+    "DownloadCount": 3876,
     "LastUpdate": 1794850245,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/148/Mogmail/versions/1.3.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/148/Mogmail/versions/1.3.0.0/update/latest.zip",
@@ -4314,7 +4336,7 @@
       "automation"
     ],
     "InternalName": "FCCH",
-    "DownloadCount": 3622,
+    "DownloadCount": 3630,
     "LastUpdate": 1790863091,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.6.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.6.0.0/update/latest.zip",
@@ -4491,12 +4513,12 @@
       "other"
     ],
     "LoadPriority": 0,
-    "AssemblyVersion": "3.1.0.1",
+    "AssemblyVersion": "3.1.0.2",
     "IconUrl": "https://raw.githubusercontent.com/zysilm/FFXIV-CombatSimulator/main/images/logo.png",
     "InternalName": "CombatSimulator",
-    "DownloadLinkInstall": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.1.0.1/CombatSimulator.zip",
-    "DownloadLinkUpdate": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.1.0.1/CombatSimulator.zip",
-    "DownloadLinkTesting": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.1.0.1/CombatSimulator.zip",
+    "DownloadLinkInstall": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.1.0.2/CombatSimulator.zip",
+    "DownloadLinkUpdate": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.1.0.2/CombatSimulator.zip",
+    "DownloadLinkTesting": "https://github.com/zysilm/FFXIV-CombatSimulator/releases/download/v3.1.0.2/CombatSimulator.zip",
     "DalamudApiLevel": 15
   },
   {
@@ -5117,7 +5139,7 @@
     "Author": "Sevii",
     "DalamudApiLevel": 15,
     "Description": "Auto updates mods and allows for more customization such as color and compositing onto other files",
-    "DownloadCount": 274982,
+    "DownloadCount": 275012,
     "DownloadLinkInstall": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkTesting": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkUpdate": "https://aetherment.sevii.dev/plugin/update",
