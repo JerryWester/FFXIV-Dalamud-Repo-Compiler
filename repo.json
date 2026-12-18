@@ -1,54 +1,28 @@
 [
   {
     "Author": "UnknownX",
-    "Name": "Cammy",
-    "Punchline": "A simple editor for the game's camera settings",
-    "Description": "A simple camera editor to change various game defaults such as zoom and fov.\nThis is a zoom hack, if you aren't comfortable with that fact, don't install it.",
-    "Changelog": "Fix camera resetting to default on zoning (Thanks to Chat Ja)",
-    "InternalName": "Cammy",
-    "AssemblyVersion": "2.1.1.2",
+    "Name": "DalamudRepoBrowser",
+    "Punchline": "Browse and add third party repositories in an instant",
+    "Description": "An interface for browsing and managing third party repositories.",
+    "Changelog": "",
+    "InternalName": "DalamudRepoBrowser",
+    "AssemblyVersion": "2.0.3.3",
     "ApplicableVersion": "any",
     "CategoryTags": [
-      "utility"
+      "other"
     ],
-    "DalamudApiLevel": 15,
-    "IconUrl": "https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/plugins/Cammy/images/icon.png",
-    "ImageUrls": [
-      "https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/plugins/Cammy/images/image1.png"
-    ],
-    "DownloadLinkInstall": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
-    "DownloadCount": 64881,
-    "LastUpdate": "1777904465"
-  },
-  {
-    "Author": "UnknownX",
-    "Name": "NoClippy",
-    "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
-    "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
-    "Changelog": "Fixed for 7.5 (Thanks to Zeffuro)",
-    "InternalName": "NoClippy",
-    "AssemblyVersion": "0.5.0.24",
-    "ApplicableVersion": "any",
-    "CategoryTags": [
-      "jobs",
-      "utility"
-    ],
-    "DalamudApiLevel": 15,
+    "DalamudApiLevel": 9,
     "IconUrl": "",
     "ImageUrls": [
       ""
     ],
-    "DownloadLinkInstall": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
+    "DownloadLinkInstall": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
-    "DownloadCount": 95875,
-    "LastUpdate": "1777510404"
+    "DownloadLinkTesting": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
+    "DownloadCount": 16401,
+    "LastUpdate": "1700166956"
   },
   {
     "Author": "UnknownX",
@@ -77,6 +51,32 @@
   },
   {
     "Author": "UnknownX",
+    "Name": "NoClippy",
+    "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
+    "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
+    "Changelog": "Fixed for 7.5 (Thanks to Zeffuro)",
+    "InternalName": "NoClippy",
+    "AssemblyVersion": "0.5.0.24",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "jobs",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "",
+    "ImageUrls": [
+      ""
+    ],
+    "DownloadLinkInstall": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/UnknownX7/NoClippy/releases/download/v0.5.0.24/latest.zip",
+    "DownloadCount": 95936,
+    "LastUpdate": "1777510404"
+  },
+  {
+    "Author": "UnknownX",
     "Name": "ReAction",
     "Punchline": "QoL for the battle system.",
     "Description": "Improves aspects of the battle system with action stacks (like MOAction) and various QoL settings.",
@@ -97,8 +97,33 @@
     "IsTestingExclusive": false,
     "DownloadLinkTesting": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
     "DownloadLinkUpdate": "https://github.com/UnknownX7/ReAction/releases/download/v1.3.5.1/latest.zip",
-    "DownloadCount": 27447,
+    "DownloadCount": 27458,
     "LastUpdate": "1777513055"
+  },
+  {
+    "Author": "UnknownX",
+    "Name": "Cammy",
+    "Punchline": "A simple editor for the game's camera settings",
+    "Description": "A simple camera editor to change various game defaults such as zoom and fov.\nThis is a zoom hack, if you aren't comfortable with that fact, don't install it.",
+    "Changelog": "Fix camera resetting to default on zoning (Thanks to Chat Ja)",
+    "InternalName": "Cammy",
+    "AssemblyVersion": "2.1.1.2",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/plugins/Cammy/images/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/plugins/Cammy/images/image1.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkTesting": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/UnknownX7/Cammy/releases/download/v2.1.1.2/latest.zip",
+    "DownloadCount": 64935,
+    "LastUpdate": "1777904465"
   },
   {
     "Author": "UnknownX",
@@ -123,38 +148,13 @@
     "LastUpdate": "1680237651"
   },
   {
-    "Author": "UnknownX",
-    "Name": "DalamudRepoBrowser",
-    "Punchline": "Browse and add third party repositories in an instant",
-    "Description": "An interface for browsing and managing third party repositories.",
-    "Changelog": "",
-    "InternalName": "DalamudRepoBrowser",
-    "AssemblyVersion": "2.0.3.3",
-    "ApplicableVersion": "any",
-    "CategoryTags": [
-      "other"
-    ],
-    "DalamudApiLevel": 9,
-    "IconUrl": "",
-    "ImageUrls": [
-      ""
-    ],
-    "DownloadLinkInstall": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadLinkTesting": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/UnknownX7/DalamudRepoBrowser/releases/download/v2.0.3.3/latest.zip",
-    "DownloadCount": 16401,
-    "LastUpdate": "1700166956"
-  },
-  {
     "Author": "kawaii, NightmareXIV",
     "Name": "Orbwalker",
     "Punchline": "S P A C E G L I D I N G",
     "Description": "Locks player movement while casting and allows for maximum caster uptime during the course of a fight.",
     "Tags": [],
     "InternalName": "Orbwalker",
-    "DownloadCount": 95658,
+    "DownloadCount": 95687,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -174,7 +174,7 @@
       "Fishing"
     ],
     "InternalName": "AutoHook",
-    "DownloadCount": 3203443,
+    "DownloadCount": 3204324,
     "LastUpdate": 1797330660,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
@@ -196,7 +196,7 @@
       "combat"
     ],
     "InternalName": "Avarice",
-    "DownloadCount": 410236,
+    "DownloadCount": 410268,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -210,6 +210,26 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/11"
   },
   {
+    "Author": "kawaii, NightmareXIV",
+    "Name": "AutoRetainer",
+    "Punchline": "Collect and assign ventures to your retainers from the comfort of your bed.",
+    "Description": "Collect and assign ventures to your retainers from the comfort of your bed.",
+    "Tags": [],
+    "InternalName": "AutoRetainer",
+    "DownloadCount": 2912020,
+    "LastUpdate": 1796944317,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
+    "AssemblyVersion": "4.6.2.32",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- More logging at plugin enabling",
+    "TestingAssemblyVersion": "4.6.2.37",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/24"
+  },
+  {
     "Author": "Taurenkey, NightmareXIV, croizat",
     "Name": "Pandora's Box",
     "Punchline": "Do you dare to open Pandora's Box?",
@@ -221,7 +241,7 @@
       "convenience"
     ],
     "InternalName": "PandorasBox",
-    "DownloadCount": 1614898,
+    "DownloadCount": 1615872,
     "LastUpdate": 1797439132,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.8/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.8/update/latest.zip",
@@ -243,7 +263,7 @@
       "marketboard"
     ],
     "InternalName": "Marketbuddy",
-    "DownloadCount": 27072,
+    "DownloadCount": 27082,
     "LastUpdate": 1777575334,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
@@ -254,24 +274,24 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/131"
   },
   {
-    "Author": "kawaii, NightmareXIV",
-    "Name": "AutoRetainer",
-    "Punchline": "Collect and assign ventures to your retainers from the comfort of your bed.",
-    "Description": "Collect and assign ventures to your retainers from the comfort of your bed.",
+    "Author": "daemitus, croizat",
+    "Name": "Yes Already",
+    "Punchline": "Clicks Yes in various dialogs you've specified.",
+    "Description": "Tired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).",
     "Tags": [],
-    "InternalName": "AutoRetainer",
-    "DownloadCount": 2911562,
-    "LastUpdate": 1796944317,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
-    "AssemblyVersion": "4.6.2.32",
+    "InternalName": "YesAlready",
+    "DownloadCount": 1669305,
+    "LastUpdate": 1797416259,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
+    "AssemblyVersion": "1.15.9.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- More logging at plugin enabling",
-    "TestingAssemblyVersion": "4.6.2.37",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/24"
+    "Changelog": "",
+    "TestingAssemblyVersion": "1.10.4.0",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.10.4.0/install/testing.zip",
+    "TestingDalamudApiLevel": "12",
+    "IconUrl": "https://puni.sh/api/plugins/icon/26"
   },
   {
     "Author": "Taurenkey, Gid, NightmareXIV",
@@ -285,7 +305,7 @@
       "other"
     ],
     "InternalName": "LazyLoot",
-    "DownloadCount": 262075,
+    "DownloadCount": 262139,
     "LastUpdate": 1796753221,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
@@ -307,7 +327,7 @@
       "utility"
     ],
     "InternalName": "Questionable",
-    "DownloadCount": 2672450,
+    "DownloadCount": 2672695,
     "LastUpdate": 1795215779,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.64/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.64/update/latest.zip",
@@ -321,26 +341,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/94"
   },
   {
-    "Author": "daemitus, croizat",
-    "Name": "Yes Already",
-    "Punchline": "Clicks Yes in various dialogs you've specified.",
-    "Description": "Tired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).",
-    "Tags": [],
-    "InternalName": "YesAlready",
-    "DownloadCount": 1668501,
-    "LastUpdate": 1797416259,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
-    "AssemblyVersion": "1.15.9.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "",
-    "TestingAssemblyVersion": "1.10.4.0",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.10.4.0/install/testing.zip",
-    "TestingDalamudApiLevel": "12",
-    "IconUrl": "https://puni.sh/api/plugins/icon/26"
-  },
-  {
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "Punchline": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
@@ -351,7 +351,7 @@
       "pvp"
     ],
     "InternalName": "WrathCombo",
-    "DownloadCount": 1321969,
+    "DownloadCount": 1322092,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -373,7 +373,7 @@
       "crafting"
     ],
     "InternalName": "Artisan",
-    "DownloadCount": 6506935,
+    "DownloadCount": 6507754,
     "LastUpdate": 1797081853,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -397,7 +397,7 @@
       "automation"
     ],
     "InternalName": "Saucy",
-    "DownloadCount": 1378406,
+    "DownloadCount": 1381438,
     "LastUpdate": 1797546769,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.4/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.4/update/latest.zip",
@@ -420,7 +420,7 @@
       "pilgrim's traverse"
     ],
     "InternalName": "Palantir",
-    "DownloadCount": 28116,
+    "DownloadCount": 28147,
     "LastUpdate": 1794057617,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
@@ -440,14 +440,14 @@
       "Accessibility"
     ],
     "InternalName": "Splatoon",
-    "DownloadCount": 2397587,
-    "LastUpdate": 1793070912,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/update/latest.zip",
-    "AssemblyVersion": "3.9.2.33",
+    "DownloadCount": 2399857,
+    "LastUpdate": 1794578642,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
+    "AssemblyVersion": "3.9.2.34",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Library updates\n- Improvements to map effect tab",
+    "Changelog": "- OnActionEffectApplied: a new script event raised when an action actually lands on a target (EffectResult), linked back to its ActionEffect. (by Redmoonwow)\n- Experimental: status events from hooks: OnGainBuffEffect / OnRemoveBuffEffect / OnUpdateBuffEffect raised from the game functions that write status slots, instead of comparing every status of every object each frame. Off by default, nothing changes unless it is enabled. (by Redmoonwow)",
     "TestingAssemblyVersion": "3.9.2.34",
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/testing.zip",
     "TestingDalamudApiLevel": "15",
@@ -468,7 +468,7 @@
     "Punchline": "Various tools to debug things.",
     "AcceptsFeedback": true,
     "Changelog": "- Fixed: The Address Inspector was not resolving types correctly.",
-    "DownloadCount": 259,
+    "DownloadCount": 263,
     "LastUpdate": 1796916848,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/HaselDebug/releases/download/v1.76.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/HaselDebug/releases/download/v1.76.3/latest.zip"
@@ -581,7 +581,7 @@
     "Punchline": "A collection of quality of life tweaks.",
     "AcceptsFeedback": true,
     "Changelog": "Update for Patch 7.58 HotFix 1.",
-    "DownloadCount": 10615,
+    "DownloadCount": 10678,
     "LastUpdate": 1796126805,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/HaselTweaks/releases/download/v50.0.6/latest.zip"
@@ -602,7 +602,7 @@
     "Punchline": "A little helper for Levequests.",
     "AcceptsFeedback": true,
     "Changelog": "- Added: You can now click on the group header in the Type filter to filter for either all Fieldcraft, Tradecraft or Grand Company Leves.\n- Added: When GatherBuddy is installed, the Queue and Recipe Tree now display GatherBuddys tooltip on fish and spearfish, including info about the Bait, Time and Weather restrictions and the next uptimes.  \n  - Please note that GatherBuddy uses the client language, not Dalamuds UI language like LeveHelper. It's out of my control.\n- Fixed: Some gatherables did not show up in the Queue.\n\nRegarding the Levemete filter\n\nThe game's database doesn't list which Levemete issues which Levequests and multiple old NPCs also rotate their Levequests when you complete one.\n\nI used to scrape a wiki to gather this data, but two weeks ago, we added Levequest issuer tracking to the Tracky plugin and already have more entries than the wiki provided!\n\nSome entries that I could confirm through another wiki are still missing, so manually added those back in for now.\n\nIf you'd like to help us, please install the Tracky plugin and enable uploads in its settings.\n\nThank you! :)",
-    "DownloadCount": 2191,
+    "DownloadCount": 2195,
     "LastUpdate": 1789065548,
     "DownloadLinkInstall": "https://github.com/Haselnussbomber/LeveHelper/releases/download/v2.6.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Haselnussbomber/LeveHelper/releases/download/v2.6.0/latest.zip"
@@ -1100,7 +1100,7 @@
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "LastUpdated": 1791948307,
-    "DownloadCount": 65766,
+    "DownloadCount": 65902,
     "DownloadLinkInstall": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkTesting": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip",
     "DownloadLinkUpdate": "https://github.com/LeonBlade/BDTHPlugin/releases/download/1.7.4.2/BDTHPlugin.zip"
@@ -1112,7 +1112,7 @@
     "Description": "Now for more than crafting!",
     "Tags": [],
     "InternalName": "SomethingNeedDoing",
-    "DownloadCount": 872517,
+    "DownloadCount": 872555,
     "LastUpdate": 1796336787,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/update/latest.zip",
@@ -1133,7 +1133,7 @@
       "tweaks"
     ],
     "InternalName": "Automaton",
-    "DownloadCount": 1196151,
+    "DownloadCount": 1196598,
     "LastUpdate": 1797419705,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.241/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.241/update/latest.zip",
@@ -1152,7 +1152,7 @@
       "glamour"
     ],
     "InternalName": "GlamourLog",
-    "DownloadCount": 69665,
+    "DownloadCount": 69677,
     "LastUpdate": 1795285442,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/update/latest.zip",
@@ -1192,7 +1192,7 @@
     "Description": "Make custom deliveries less annoying by automating the process.",
     "Tags": [],
     "InternalName": "vsatisfy",
-    "DownloadCount": 203435,
+    "DownloadCount": 203455,
     "LastUpdate": 1795646629,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/update/latest.zip",
@@ -1209,7 +1209,7 @@
     "Description": "Automate gathering, workshop assignments, etc.",
     "Tags": [],
     "InternalName": "visland",
-    "DownloadCount": 950828,
+    "DownloadCount": 950866,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -1226,7 +1226,7 @@
     "Description": "Based on ezFauxHollows, but uses known patterns instead of general-purpose solver.",
     "Tags": [],
     "InternalName": "vfaux",
-    "DownloadCount": 100261,
+    "DownloadCount": 100262,
     "LastUpdate": 1777496806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/update/latest.zip",
@@ -1243,7 +1243,7 @@
     "Description": "A bunch of utilities to simplify bosses. Currently supports endwalker content.",
     "Tags": [],
     "InternalName": "BossMod",
-    "DownloadCount": 3055710,
+    "DownloadCount": 3058207,
     "LastUpdate": 1797543776,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.28/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.28/update/latest.zip",
@@ -1268,7 +1268,7 @@
     "Description": "Bot that does fall guys event automatically.",
     "Tags": [],
     "InternalName": "vfallguy",
-    "DownloadCount": 70728,
+    "DownloadCount": 70729,
     "LastUpdate": 1791755090,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/update/latest.zip",
@@ -1285,7 +1285,7 @@
     "Description": "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.",
     "Tags": [],
     "InternalName": "vnavmesh",
-    "DownloadCount": 1996739,
+    "DownloadCount": 1996888,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -2104,7 +2104,7 @@
       "mgp"
     ],
     "InternalName": "Chocoholic",
-    "DownloadCount": 7533,
+    "DownloadCount": 7535,
     "LastUpdate": 1778089832,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/update/latest.zip",
@@ -2121,7 +2121,7 @@
     "Description": "Your personal vending machine.",
     "Tags": [],
     "InternalName": "Dropbox",
-    "DownloadCount": 51649,
+    "DownloadCount": 51657,
     "LastUpdate": 1783980806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/update/latest.zip",
@@ -2142,7 +2142,7 @@
       "gpose"
     ],
     "InternalName": "Hyperborea",
-    "DownloadCount": 55069,
+    "DownloadCount": 55075,
     "LastUpdate": 1795988719,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/update/latest.zip",
@@ -2196,7 +2196,7 @@
       "gather n chill"
     ],
     "InternalName": "GatherChill",
-    "DownloadCount": 12079,
+    "DownloadCount": 12128,
     "LastUpdate": 1797353125,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.15/update/latest.zip",
@@ -2217,7 +2217,7 @@
       "Sanctuary"
     ],
     "InternalName": "ExplorersIcebox",
-    "DownloadCount": 55993,
+    "DownloadCount": 55996,
     "LastUpdate": 1779884677,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/update/latest.zip",
@@ -2238,7 +2238,7 @@
       "Gatherers"
     ],
     "InternalName": "ChilledLeves",
-    "DownloadCount": 162660,
+    "DownloadCount": 162710,
     "LastUpdate": 1796734927,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/update/latest.zip",
@@ -2257,7 +2257,7 @@
       "Gatherers"
     ],
     "InternalName": "ICE",
-    "DownloadCount": 1390416,
+    "DownloadCount": 1391324,
     "LastUpdate": 1797461507,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/70/ICE/versions/1.0.0.8/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/70/ICE/versions/1.0.0.8/update/latest.zip",
@@ -2283,7 +2283,7 @@
     "Description": "Your personal Henchman doing all the heavy lifting for you!\n\n- A/B Rank Farmer\n- Hunt Logs\n- Hunt Bills\n- Retainer Creation\n- Character Creation\n- Multi Account Trading\n- Multicharacter Ocean Fishing Cycler\n- Chocobokeeps\nand more to come.",
     "Tags": [],
     "InternalName": "Henchman",
-    "DownloadCount": 288653,
+    "DownloadCount": 288827,
     "LastUpdate": 1797442703,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.12/update/latest.zip",
@@ -2300,7 +2300,7 @@
     "Description": "Your personal shopper who will take care of all your currency spendings!\n\nKnightshopper: because even knights deserve a squire for their shopping.",
     "Tags": [],
     "InternalName": "Knightshopper",
-    "DownloadCount": 25254,
+    "DownloadCount": 25280,
     "LastUpdate": 1796995073,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/update/latest.zip",
@@ -2326,7 +2326,7 @@
       "collections"
     ],
     "InternalName": "MogVault",
-    "DownloadCount": 4563,
+    "DownloadCount": 4584,
     "LastUpdate": 1797331996,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.6/update/latest.zip",
@@ -2347,7 +2347,7 @@
       "smartnav"
     ],
     "InternalName": "MappingTheRealm",
-    "DownloadCount": 66088,
+    "DownloadCount": 66173,
     "LastUpdate": 1797083287,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/update/latest.zip",
@@ -2364,7 +2364,7 @@
     "Description": "Better Grand Company Deliveries",
     "Tags": [],
     "InternalName": "Deliveroo",
-    "DownloadCount": 20039,
+    "DownloadCount": 20044,
     "LastUpdate": 1777864065,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/79/Deliveroo/versions/7.5.0.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/79/Deliveroo/versions/7.5.0.2/update/latest.zip",
@@ -2386,7 +2386,7 @@
       "yeet"
     ],
     "InternalName": "ARDiscard",
-    "DownloadCount": 5465,
+    "DownloadCount": 5467,
     "LastUpdate": 1777603212,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/80/ARDiscard/versions/8.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/80/ARDiscard/versions/8.5/update/latest.zip",
@@ -2461,7 +2461,7 @@
       "gearsets"
     ],
     "InternalName": "Gearsetter",
-    "DownloadCount": 41836,
+    "DownloadCount": 41843,
     "LastUpdate": 1777759856,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/update/latest.zip",
@@ -2482,7 +2482,7 @@
       "missions"
     ],
     "InternalName": "Squadronista",
-    "DownloadCount": 9887,
+    "DownloadCount": 9889,
     "LastUpdate": 1778554077,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/update/latest.zip",
@@ -2508,7 +2508,7 @@
       "\"AoE\""
     ],
     "InternalName": "VIWI",
-    "DownloadCount": 45613,
+    "DownloadCount": 45619,
     "LastUpdate": 1780272595,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.62/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.62/update/latest.zip",
@@ -2534,7 +2534,7 @@
       "erdelf"
     ],
     "InternalName": "AutoDuty",
-    "DownloadCount": 2540729,
+    "DownloadCount": 2544416,
     "LastUpdate": 1797555963,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.405/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.405/update/latest.zip",
@@ -2567,7 +2567,7 @@
       "erdelf"
     ],
     "InternalName": "FCTracker",
-    "DownloadCount": 7671,
+    "DownloadCount": 7744,
     "LastUpdate": 1797539319,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.45/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.45/update/latest.zip",
@@ -2700,7 +2700,7 @@
       "simulation"
     ],
     "InternalName": "AetherGotchi",
-    "DownloadCount": 47,
+    "DownloadCount": 48,
     "LastUpdate": 1797149144,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/191/AetherGotchi/versions/0.1.0.8/update/latest.zip",
@@ -2725,7 +2725,7 @@
       "Chat"
     ],
     "InternalName": "BlackJackButtler",
-    "DownloadCount": 3552,
+    "DownloadCount": 3554,
     "LastUpdate": 1793650826,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.0.6/update/latest.zip",
@@ -2791,7 +2791,7 @@
       "calendar"
     ],
     "InternalName": "Burnout",
-    "DownloadCount": 451,
+    "DownloadCount": 452,
     "LastUpdate": 1780417356,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/update/latest.zip",
@@ -2813,7 +2813,7 @@
       "Lifestream"
     ],
     "InternalName": "ActiveVenueFinder",
-    "DownloadCount": 1203,
+    "DownloadCount": 1205,
     "LastUpdate": 1791940244,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/update/latest.zip",
@@ -2824,34 +2824,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/129",
     "ImageUrls": [
       "https://s3.puni.sh/media/plugin/129/image-f40fot6m5jm.png"
-    ]
-  },
-  {
-    "Author": "Valenth Siveria",
-    "Name": "Throw Crap Out",
-    "Punchline": "Don't carry your old stuff around",
-    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
-    "Tags": [
-      "armoury",
-      "cleanup",
-      "inventory",
-      "sorting",
-      "gear"
-    ],
-    "InternalName": "ThrowCrapOut",
-    "DownloadCount": 431,
-    "LastUpdate": 1797522769,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
-    "AssemblyVersion": "0.6.0.7",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "0.6.0.7: Log copy implementation and possible sort stuck fix",
-    "IconUrl": "https://puni.sh/api/plugins/icon/182",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
-      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
-      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
     ]
   },
   {
@@ -2879,6 +2851,34 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/179"
   },
   {
+    "Author": "Valenth Siveria",
+    "Name": "Throw Crap Out",
+    "Punchline": "Don't carry your old stuff around",
+    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
+    "Tags": [
+      "armoury",
+      "cleanup",
+      "inventory",
+      "sorting",
+      "gear"
+    ],
+    "InternalName": "ThrowCrapOut",
+    "DownloadCount": 441,
+    "LastUpdate": 1797522769,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
+    "AssemblyVersion": "0.6.0.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "0.6.0.7: Log copy implementation and possible sort stuck fix",
+    "IconUrl": "https://puni.sh/api/plugins/icon/182",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
+      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
+      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
+    ]
+  },
+  {
     "Author": "xan_0",
     "Name": "Cope, Seethe, Meld",
     "Punchline": "Why would you make a plugin for something you do once or twice an expansion?",
@@ -2888,7 +2888,7 @@
       "automation"
     ],
     "InternalName": "CopeSeetheMeld",
-    "DownloadCount": 6989,
+    "DownloadCount": 6990,
     "LastUpdate": 1783019821,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/69/CopeSeetheMeld/versions/0.0.3.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/69/CopeSeetheMeld/versions/0.0.3.1/update/latest.zip",
@@ -2913,7 +2913,7 @@
       "dungeon"
     ],
     "InternalName": "NecroLens",
-    "DownloadCount": 78712,
+    "DownloadCount": 78713,
     "LastUpdate": 1777738526,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/update/latest.zip",
@@ -2959,7 +2959,7 @@
     "Description": "Advanced inventory management with safety filters and auto-discard",
     "Tags": [],
     "InternalName": "wahventory",
-    "DownloadCount": 66768,
+    "DownloadCount": 66781,
     "LastUpdate": 1797297933,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/update/latest.zip",
@@ -2975,7 +2975,7 @@
     "Description": "Jumping Puzzle Directory for the Strange Housing Discord",
     "Tags": [],
     "InternalName": "WahJumps",
-    "DownloadCount": 3963,
+    "DownloadCount": 3969,
     "LastUpdate": 1797297836,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/update/latest.zip",
@@ -2997,7 +2997,7 @@
       "utility"
     ],
     "InternalName": "PluginPresetManager",
-    "DownloadCount": 1213,
+    "DownloadCount": 1215,
     "LastUpdate": 1797209840,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/105/PluginPresetManager/versions/20.0.0.3/update/latest.zip",
@@ -3015,7 +3015,7 @@
       "wah"
     ],
     "InternalName": "PaissaWah",
-    "DownloadCount": 1096,
+    "DownloadCount": 1100,
     "LastUpdate": 1797297792,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/139/PaissaWah/versions/20.0.0.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/139/PaissaWah/versions/20.0.0.2/update/latest.zip",
@@ -3058,7 +3058,7 @@
       "travel"
     ],
     "InternalName": "BstHelper",
-    "DownloadCount": 1638,
+    "DownloadCount": 1640,
     "LastUpdate": 1789231486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/176/BstHelper/versions/0.1.7.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/176/BstHelper/versions/0.1.7.0/update/latest.zip",
@@ -3080,7 +3080,7 @@
       "utility"
     ],
     "InternalName": "WahTools",
-    "DownloadCount": 26772,
+    "DownloadCount": 26797,
     "LastUpdate": 1797342870,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.95/update/latest.zip",
@@ -3102,7 +3102,7 @@
       "ui"
     ],
     "InternalName": "wahbuttons",
-    "DownloadCount": 347,
+    "DownloadCount": 349,
     "LastUpdate": 1797297970,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/181/wahbuttons/versions/20.0.0.5/update/latest.zip",
@@ -3190,7 +3190,7 @@
       "Cutscene"
     ],
     "InternalName": "Skippy",
-    "DownloadCount": 10980,
+    "DownloadCount": 11001,
     "LastUpdate": 1797171315,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/update/latest.zip",
@@ -3222,7 +3222,7 @@
       "AbilityFix"
     ],
     "InternalName": "CatTweaks",
-    "DownloadCount": 449,
+    "DownloadCount": 453,
     "LastUpdate": 1797355875,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.6.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.6.0.0/update/latest.zip",
@@ -3339,7 +3339,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Database/releases/download/v0.0.0.51/latest.zip",
     "LastUpdate": 1795835563,
     "Changelog": "v0.0.0.51 release of XA-Database",
-    "DownloadCount": 5369,
+    "DownloadCount": 5371,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Database",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Database"
@@ -3366,7 +3366,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.78/latest.zip",
     "LastUpdate": 1796597186,
     "Changelog": "v0.0.0.78 release of XA Slave.",
-    "DownloadCount": 11337,
+    "DownloadCount": 11342,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Slave",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Slave"
@@ -3420,7 +3420,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.13/latest.zip",
     "LastUpdate": 1797083441,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 347,
+    "DownloadCount": 348,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Zod",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Zod"
@@ -3448,7 +3448,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.3.1.39/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.3.1.39/latest.zip",
     "DownloadCountBasis": "bmr-package-v1",
-    "DownloadCount": 6875,
+    "DownloadCount": 6912,
     "RepoTitle": "Dhog",
     "SourceRepoName": "BMRVariantLoader-Public",
     "SourceRepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public"
@@ -3476,7 +3476,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 13493,
+    "DownloadCount": 13511,
     "RepoTitle": "Dhog",
     "SourceRepoName": "FrenRider",
     "SourceRepoUrl": "https://github.com/McVaxius/FrenRider"
@@ -3521,7 +3521,7 @@
     "IsTestingExclusive": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/LootGoblin/master/LootGoblin/images/icon.png",
-    "DownloadCount": 14993,
+    "DownloadCount": 15016,
     "RepoTitle": "Dhog",
     "SourceRepoName": "LootGoblin",
     "SourceRepoUrl": "https://github.com/McVaxius/LootGoblin"
@@ -3549,7 +3549,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 10875,
+    "DownloadCount": 10888,
     "RepoTitle": "Dhog",
     "SourceRepoName": "MOGTOME",
     "SourceRepoUrl": "https://github.com/McVaxius/MOGTOME"
@@ -3582,7 +3582,7 @@
     "IsTestingExclusive": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/VERMAXION/master/VERMAXION/images/icon.png",
-    "DownloadCount": 12523,
+    "DownloadCount": 12528,
     "RepoTitle": "Dhog",
     "SourceRepoName": "VERMAXION",
     "SourceRepoUrl": "https://github.com/McVaxius/VERMAXION"
@@ -3610,7 +3610,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 3876,
+    "DownloadCount": 3878,
     "RepoTitle": "Dhog",
     "SourceRepoName": "HelloFellowHuman",
     "SourceRepoUrl": "https://github.com/McVaxius/HelloFellowHuman"
@@ -3638,7 +3638,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 3027,
+    "DownloadCount": 3029,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ChocoboColourized",
     "SourceRepoUrl": "https://github.com/McVaxius/ChocoboColourized"
@@ -3665,7 +3665,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/DhogGPT/releases/download/v2.0.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/DhogGPT/releases/download/v2.0.0.21/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DhogGPT/master/DhogGPT/images/icon.png",
-    "DownloadCount": 1627,
+    "DownloadCount": 1628,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DhogGPT",
     "SourceRepoUrl": "https://github.com/McVaxius/DhogGPT"
@@ -3692,7 +3692,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.3/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.3/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DPS/master/DPS/images/icon.png",
-    "DownloadCount": 3196,
+    "DownloadCount": 3199,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DPS",
     "SourceRepoUrl": "https://github.com/McVaxius/DPS"
@@ -3718,7 +3718,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dheacon/releases/download/v3.0.0.20/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dheacon/main/dheacon/images/icon.png",
-    "DownloadCount": 1071,
+    "DownloadCount": 1072,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dheacon",
     "SourceRepoUrl": "https://github.com/McVaxius/dheacon"
@@ -3743,7 +3743,7 @@
     "DownloadLinkUpdate": "https://github.com/McVaxius/Krangler/releases/download/v2.0.0.22/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/Krangler/master/Krangler/images/icon.png",
     "ImageUrls": [],
-    "DownloadCount": 1701,
+    "DownloadCount": 1702,
     "RepoTitle": "Dhog",
     "SourceRepoName": "Krangler",
     "SourceRepoUrl": "https://github.com/McVaxius/Krangler"
@@ -3769,7 +3769,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/ChokeAbo/releases/download/v2.0.0.30/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/ChokeAbo/releases/download/v2.0.0.30/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/ChokeAbo/main/ChokeAbo/images/icon.png",
-    "DownloadCount": 2847,
+    "DownloadCount": 2850,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ChokeAbo",
     "SourceRepoUrl": "https://github.com/McVaxius/ChokeAbo"
@@ -3796,7 +3796,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/TTSL/releases/download/v1.0.0.21/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/TTSL/master/TTSL/images/icon.png",
-    "DownloadCount": 1638,
+    "DownloadCount": 1639,
     "RepoTitle": "Dhog",
     "SourceRepoName": "TTSL",
     "SourceRepoUrl": "https://github.com/McVaxius/TTSL"
@@ -3823,7 +3823,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/botology/releases/download/v3.1.0.12/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/botology/releases/download/v3.1.0.12/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/botology/main/botology/images/icon.png",
-    "DownloadCount": 3529,
+    "DownloadCount": 3532,
     "RepoTitle": "Dhog",
     "SourceRepoName": "botology",
     "SourceRepoUrl": "https://github.com/McVaxius/botology"
@@ -3850,7 +3850,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/Coppelia/releases/download/v3.0.0.22/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/Coppelia/releases/download/v3.0.0.22/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/Coppelia/main/Coppelia/images/icon.png",
-    "DownloadCount": 1058,
+    "DownloadCount": 1059,
     "RepoTitle": "Dhog",
     "SourceRepoName": "Coppelia",
     "SourceRepoUrl": "https://github.com/McVaxius/Coppelia"
@@ -3880,7 +3880,7 @@
     "ImageUrls": [
       "https://github.com/McVaxius/footballer/releases/download/v2.0.0.26/preview-1.png"
     ],
-    "DownloadCount": 1090,
+    "DownloadCount": 1091,
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
     "SourceRepoUrl": "https://github.com/McVaxius/footballer"
@@ -3907,7 +3907,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/ADS/releases/download/v2.1.0.10/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/ADS/releases/download/v2.1.0.10/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/ADS/main/ADS/images/icon.png",
-    "DownloadCount": 14421,
+    "DownloadCount": 14444,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ADS",
     "SourceRepoUrl": "https://github.com/McVaxius/ADS"
@@ -3938,7 +3938,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 2712,
+    "DownloadCount": 2714,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dad",
     "SourceRepoUrl": "https://github.com/McVaxius/dad"
@@ -3963,7 +3963,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 684,
+    "DownloadCount": 686,
     "RepoTitle": "Dhog",
     "SourceRepoName": "mom-public",
     "SourceRepoUrl": "https://github.com/McVaxius/mom-public"
@@ -3988,7 +3988,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 464,
+    "DownloadCount": 465,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dhognav-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dhognav-public"
@@ -4015,7 +4015,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1577,
+    "DownloadCount": 1584,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public"
@@ -4026,7 +4026,7 @@
     "Author": "WigglyMuffin, CryoTechnic",
     "DalamudApiLevel": 15,
     "Description": "Formerly Questionable.\n\nAutomates quests from accept to turn-in - main scenario, class and job, allied society and side quests.\n\nSmart navigation plans the route across zones using aetherytes, aethernet and transports, then walks you to each objective. Dialogue, interactions and turn-ins are handled for you.",
-    "DownloadCount": 18253,
+    "DownloadCount": 18287,
     "DownloadLinkInstall": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.37/latest.zip",
     "DownloadLinkTesting": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.37/latest.zip",
@@ -4053,7 +4053,7 @@
     "Author": "WigglyMuffin",
     "DalamudApiLevel": 15,
     "Description": "Uploads your game statistics (such as quest progress, gil, retainer stats) to an InfluxDB or QuestDB instance, making it possible to automatically track your progress through external tools such as Grafana.\n\nOriginally created by Liza Carvelli.",
-    "DownloadCount": 4787,
+    "DownloadCount": 4788,
     "DownloadLinkInstall": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/Influx.png",
@@ -4074,7 +4074,7 @@
     "Author": "MacaronDream, DhogGPT, XA",
     "DalamudApiLevel": 15,
     "Description": "Automated character rotation and quest sequence execution for Questionable.\n\nAutomates multi-character MSQ progression by intelligently switching between characters based on quest completion and level requirements. Features include:\n- Automatic character switching and quest tracking\n- MSQ progression monitoring across all characters\n- Allied Society quest rotation and prioritization\n- Event quest automation with prerequisite checking\n- Chauffeur Mode for following main character through quests\n- Data Center travel automation\n- Stop point configuration for controlled progression\n\nRequired Plugins: Questionable, AutoRetainer",
-    "DownloadCount": 8449,
+    "DownloadCount": 8453,
     "DownloadLinkInstall": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.38/QSTCompanion.zip",
     "DownloadLinkUpdate": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.38/QSTCompanion.zip",
     "IconUrl": "https://raw.githubusercontent.com/MacaronDream/QSTCompanion/main/icon.png",
@@ -4333,7 +4333,7 @@
       "モグポスト"
     ],
     "InternalName": "Mogmail",
-    "DownloadCount": 3916,
+    "DownloadCount": 3919,
     "LastUpdate": 1794850245,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/148/Mogmail/versions/1.3.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/148/Mogmail/versions/1.3.0.0/update/latest.zip",
@@ -4363,7 +4363,7 @@
       "automation"
     ],
     "InternalName": "FCCH",
-    "DownloadCount": 3672,
+    "DownloadCount": 3765,
     "LastUpdate": 1797556127,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.7.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.7.0.0/update/latest.zip",
@@ -5166,7 +5166,7 @@
     "Author": "Sevii",
     "DalamudApiLevel": 15,
     "Description": "Auto updates mods and allows for more customization such as color and compositing onto other files",
-    "DownloadCount": 275155,
+    "DownloadCount": 275165,
     "DownloadLinkInstall": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkTesting": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkUpdate": "https://aetherment.sevii.dev/plugin/update",
