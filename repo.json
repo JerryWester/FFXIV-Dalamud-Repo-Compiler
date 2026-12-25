@@ -154,7 +154,7 @@
     "Description": "Locks player movement while casting and allows for maximum caster uptime during the course of a fight.",
     "Tags": [],
     "InternalName": "Orbwalker",
-    "DownloadCount": 96734,
+    "DownloadCount": 96760,
     "LastUpdate": 1796162486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -165,29 +165,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/12"
   },
   {
-    "Author": "Det, croizat",
-    "Name": "AutoHook",
-    "Punchline": "Makes fishing less (or more) boring",
-    "Description": "It hooks the fish for you, can you believe it?",
-    "Tags": [
-      "Gathering",
-      "Fishing"
-    ],
-    "InternalName": "AutoHook",
-    "DownloadCount": 3218910,
-    "LastUpdate": 1797330660,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
-    "AssemblyVersion": "6.1.1.7",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "",
-    "TestingAssemblyVersion": "6.0.1.2",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.0.1.2/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/47"
-  },
-  {
     "Author": "kawaii, NightmareXIV",
     "Name": "Avarice",
     "Punchline": "Positional feedback with pixel perfect rear/flank tracking, range indicators, and more.",
@@ -196,7 +173,7 @@
       "combat"
     ],
     "InternalName": "Avarice",
-    "DownloadCount": 411269,
+    "DownloadCount": 411297,
     "LastUpdate": 1785546003,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -210,13 +187,61 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/11"
   },
   {
+    "Author": "Det, croizat",
+    "Name": "AutoHook",
+    "Punchline": "Makes fishing less (or more) boring",
+    "Description": "It hooks the fish for you, can you believe it?",
+    "Tags": [
+      "Gathering",
+      "Fishing"
+    ],
+    "InternalName": "AutoHook",
+    "DownloadCount": 3219089,
+    "LastUpdate": 1797330660,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
+    "AssemblyVersion": "6.1.1.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "",
+    "TestingAssemblyVersion": "6.0.1.2",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.0.1.2/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/47"
+  },
+  {
+    "Author": "Taurenkey, NightmareXIV, croizat",
+    "Name": "Pandora's Box",
+    "Punchline": "Do you dare to open Pandora's Box?",
+    "Description": "Pandora's Box is a collection of major QoL tweaks and adjustments.\n\nOpen the box with /pandora",
+    "Tags": [
+      "qol",
+      "tweaks",
+      "automation",
+      "convenience"
+    ],
+    "InternalName": "PandorasBox",
+    "DownloadCount": 1646828,
+    "LastUpdate": 1797790471,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.10/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.10/update/latest.zip",
+    "AssemblyVersion": "1.7.0.10",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- Updates to search, allowing inventories to be resized natively whilst features are enabled, accessibility and add feature for searching titles.",
+    "TestingAssemblyVersion": "1.6.4.2",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.6.4.2/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/8"
+  },
+  {
     "Author": "kawaii, NightmareXIV",
     "Name": "AutoRetainer",
     "Punchline": "Collect and assign ventures to your retainers from the comfort of your bed.",
     "Description": "Collect and assign ventures to your retainers from the comfort of your bed.",
     "Tags": [],
     "InternalName": "AutoRetainer",
-    "DownloadCount": 2944818,
+    "DownloadCount": 2945244,
     "LastUpdate": 1797212097,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.37/update/latest.zip",
@@ -238,7 +263,7 @@
       "marketboard"
     ],
     "InternalName": "Marketbuddy",
-    "DownloadCount": 27402,
+    "DownloadCount": 27410,
     "LastUpdate": 1777575334,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
@@ -247,51 +272,6 @@
     "DalamudApiLevel": "15",
     "Changelog": "- 7.5",
     "IconUrl": "https://puni.sh/api/plugins/icon/131"
-  },
-  {
-    "Author": "Taurenkey, NightmareXIV, croizat",
-    "Name": "Pandora's Box",
-    "Punchline": "Do you dare to open Pandora's Box?",
-    "Description": "Pandora's Box is a collection of major QoL tweaks and adjustments.\n\nOpen the box with /pandora",
-    "Tags": [
-      "qol",
-      "tweaks",
-      "automation",
-      "convenience"
-    ],
-    "InternalName": "PandorasBox",
-    "DownloadCount": 1646535,
-    "LastUpdate": 1797790471,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.10/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.10/update/latest.zip",
-    "AssemblyVersion": "1.7.0.10",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Updates to search, allowing inventories to be resized natively whilst features are enabled, accessibility and add feature for searching titles.",
-    "TestingAssemblyVersion": "1.6.4.2",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.6.4.2/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/8"
-  },
-  {
-    "Author": "daemitus, croizat",
-    "Name": "Yes Already",
-    "Punchline": "Clicks Yes in various dialogs you've specified.",
-    "Description": "Tired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).",
-    "Tags": [],
-    "InternalName": "YesAlready",
-    "DownloadCount": 1680419,
-    "LastUpdate": 1797416259,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
-    "AssemblyVersion": "1.15.9.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "",
-    "TestingAssemblyVersion": "1.10.4.0",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.10.4.0/install/testing.zip",
-    "TestingDalamudApiLevel": "12",
-    "IconUrl": "https://puni.sh/api/plugins/icon/26"
   },
   {
     "Author": "Taurenkey, Gid, NightmareXIV",
@@ -305,7 +285,7 @@
       "other"
     ],
     "InternalName": "LazyLoot",
-    "DownloadCount": 263691,
+    "DownloadCount": 263725,
     "LastUpdate": 1796753221,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
@@ -327,7 +307,7 @@
       "utility"
     ],
     "InternalName": "Questionable",
-    "DownloadCount": 2696078,
+    "DownloadCount": 2696287,
     "LastUpdate": 1797725387,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.65/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.65/update/latest.zip",
@@ -341,6 +321,26 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/94"
   },
   {
+    "Author": "daemitus, croizat",
+    "Name": "Yes Already",
+    "Punchline": "Clicks Yes in various dialogs you've specified.",
+    "Description": "Tired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).",
+    "Tags": [],
+    "InternalName": "YesAlready",
+    "DownloadCount": 1680527,
+    "LastUpdate": 1797416259,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
+    "AssemblyVersion": "1.15.9.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "",
+    "TestingAssemblyVersion": "1.10.4.0",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.10.4.0/install/testing.zip",
+    "TestingDalamudApiLevel": "12",
+    "IconUrl": "https://puni.sh/api/plugins/icon/26"
+  },
+  {
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "Punchline": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
@@ -351,7 +351,7 @@
       "pvp"
     ],
     "InternalName": "WrathCombo",
-    "DownloadCount": 1325647,
+    "DownloadCount": 1325741,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -365,28 +365,6 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/60"
   },
   {
-    "Author": "Taurenkey, kawaii, NightmareXIV",
-    "Name": "Artisan",
-    "Punchline": "A 'simple' crafting plugin.",
-    "Description": "The all-in-one crafting plugin. Perfect for people with next to no knowledge about crafting rotations. No need for a library of different macros, the solvers will work dynamically to try and complete your crafts. Also provides convenient ways to craft lists of items or grind out a specific item repeatedly.",
-    "Tags": [
-      "crafting"
-    ],
-    "InternalName": "Artisan",
-    "DownloadCount": 6525025,
-    "LastUpdate": 1797081853,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
-    "AssemblyVersion": "5.0.4.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "- Check out the \"What's new\" button in the main window for details.",
-    "TestingAssemblyVersion": "4.0.5.16",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/6/Artisan/versions/4.0.5.16/install/testing.zip",
-    "TestingDalamudApiLevel": "15",
-    "IconUrl": "https://puni.sh/api/plugins/icon/6"
-  },
-  {
     "Author": "Taurenkey, Kage, NightmareXIV",
     "Name": "Saucy",
     "Punchline": "When working for MGP is too much effort.",
@@ -397,7 +375,7 @@
       "automation"
     ],
     "InternalName": "Saucy",
-    "DownloadCount": 1414168,
+    "DownloadCount": 1414362,
     "LastUpdate": 1797632648,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.4.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.4.0/update/latest.zip",
@@ -420,7 +398,7 @@
       "pilgrim's traverse"
     ],
     "InternalName": "Palantir",
-    "DownloadCount": 28906,
+    "DownloadCount": 28921,
     "LastUpdate": 1794057617,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
@@ -429,6 +407,28 @@
     "DalamudApiLevel": "15",
     "Changelog": "IPC for bossmod",
     "IconUrl": "https://puni.sh/api/plugins/icon/169"
+  },
+  {
+    "Author": "Taurenkey, kawaii, NightmareXIV",
+    "Name": "Artisan",
+    "Punchline": "A 'simple' crafting plugin.",
+    "Description": "The all-in-one crafting plugin. Perfect for people with next to no knowledge about crafting rotations. No need for a library of different macros, the solvers will work dynamically to try and complete your crafts. Also provides convenient ways to craft lists of items or grind out a specific item repeatedly.",
+    "Tags": [
+      "crafting"
+    ],
+    "InternalName": "Artisan",
+    "DownloadCount": 6525324,
+    "LastUpdate": 1797081853,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
+    "AssemblyVersion": "5.0.4.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "- Check out the \"What's new\" button in the main window for details.",
+    "TestingAssemblyVersion": "4.0.5.16",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/6/Artisan/versions/4.0.5.16/install/testing.zip",
+    "TestingDalamudApiLevel": "15",
+    "IconUrl": "https://puni.sh/api/plugins/icon/6"
   },
   {
     "Author": "NightmareXIV",
@@ -440,7 +440,7 @@
       "Accessibility"
     ],
     "InternalName": "Splatoon",
-    "DownloadCount": 2420726,
+    "DownloadCount": 2420837,
     "LastUpdate": 1794578642,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
@@ -1112,7 +1112,7 @@
     "Description": "Now for more than crafting!",
     "Tags": [],
     "InternalName": "SomethingNeedDoing",
-    "DownloadCount": 873608,
+    "DownloadCount": 873626,
     "LastUpdate": 1796336787,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/update/latest.zip",
@@ -1133,7 +1133,7 @@
       "tweaks"
     ],
     "InternalName": "Automaton",
-    "DownloadCount": 1211187,
+    "DownloadCount": 1211389,
     "LastUpdate": 1797929571,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.242/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.242/update/latest.zip",
@@ -1152,7 +1152,7 @@
       "glamour"
     ],
     "InternalName": "GlamourLog",
-    "DownloadCount": 70181,
+    "DownloadCount": 70202,
     "LastUpdate": 1795285442,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/update/latest.zip",
@@ -1192,7 +1192,7 @@
     "Description": "Make custom deliveries less annoying by automating the process.",
     "Tags": [],
     "InternalName": "vsatisfy",
-    "DownloadCount": 213811,
+    "DownloadCount": 213936,
     "LastUpdate": 1797956209,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.53/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.53/update/latest.zip",
@@ -1209,7 +1209,7 @@
     "Description": "Automate gathering, workshop assignments, etc.",
     "Tags": [],
     "InternalName": "visland",
-    "DownloadCount": 952295,
+    "DownloadCount": 952318,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -1226,7 +1226,7 @@
     "Description": "Based on ezFauxHollows, but uses known patterns instead of general-purpose solver.",
     "Tags": [],
     "InternalName": "vfaux",
-    "DownloadCount": 100395,
+    "DownloadCount": 100397,
     "LastUpdate": 1777496806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/29/vfaux/versions/0.0.0.12/update/latest.zip",
@@ -1243,7 +1243,7 @@
     "Description": "A bunch of utilities to simplify bosses. Currently supports endwalker content.",
     "Tags": [],
     "InternalName": "BossMod",
-    "DownloadCount": 3087847,
+    "DownloadCount": 3088060,
     "LastUpdate": 1797618925,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.29/update/latest.zip",
@@ -1268,7 +1268,7 @@
     "Description": "Bot that does fall guys event automatically.",
     "Tags": [],
     "InternalName": "vfallguy",
-    "DownloadCount": 70836,
+    "DownloadCount": 70839,
     "LastUpdate": 1791755090,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/update/latest.zip",
@@ -1285,7 +1285,7 @@
     "Description": "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.",
     "Tags": [],
     "InternalName": "vnavmesh",
-    "DownloadCount": 2001715,
+    "DownloadCount": 2001831,
     "LastUpdate": 1793814366,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -1475,13 +1475,13 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.30/latest.zip",
-    "AssemblyVersion": "7.5.8.30",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.30/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.31/latest.zip",
+    "AssemblyVersion": "7.5.8.31",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.31/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "## What's Changed\r\n* Fix for ground targeting AOEs by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1455\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.29...7.5.8.30",
-    "DownloadCount": 3769281
+    "Changelog": "## What's Changed\r\n* Fixes for lower level action usage and action charges by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1457\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.30...7.5.8.31",
+    "DownloadCount": 3769899
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1514,7 +1514,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.17/latest.zip",
     "TestingAssemblyVersion": "7.5.8.17",
     "Changelog": "## What's Changed\r\n* Misc minor fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1441\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.36...7.5.8.37",
-    "DownloadCount": 4158244
+    "DownloadCount": 4160105
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1542,7 +1542,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 48865
+    "DownloadCount": 48868
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1571,7 +1571,7 @@
     "AssemblyVersion": "7.5.0.3",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
     "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-    "DownloadCount": 64715
+    "DownloadCount": 64720
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1603,13 +1603,13 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/GBR_Icon.png",
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.30/latest.zip",
-    "AssemblyVersion": "7.5.8.30",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.30/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.31/latest.zip",
+    "AssemblyVersion": "7.5.8.31",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.31/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
-    "Changelog": "## What's Changed\r\n* Various minor fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/712\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/713\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.29...7.5.8.30",
-    "DownloadCount": 1337268
+    "Changelog": "## What's Changed\r\n* Fix for gather log marking by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/714\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.30...7.5.8.31",
+    "DownloadCount": 1338803
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1635,7 +1635,7 @@
     "AssemblyVersion": "7.5.0.0",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RebornToolbox/releases/download/7.5.0.0/RebornToolbox.zip",
     "Changelog": "## What's Changed\r\n* api15 by @Shiori-Zephyr in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/16\r\n* API 15 compatibility by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RebornToolbox/compare/7.4.5.0...7.5.0.0",
-    "DownloadCount": 32663
+    "DownloadCount": 32664
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1666,7 +1666,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.2.5.3/ZodiacBuddyReborn.zip",
     "TestingAssemblyVersion": "7.2.5.3",
     "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-    "DownloadCount": 28145
+    "DownloadCount": 28149
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1700,7 +1700,7 @@
     "AssemblyVersion": "7.5.8.7",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.7/latest.zip",
     "Changelog": "## What's Changed\r\n* RBMT update, fixes for tomestone lookups, config storage rework by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/43\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.6...7.5.8.7",
-    "DownloadCount": 92725
+    "DownloadCount": 92794
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1734,7 +1734,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 10956
+    "DownloadCount": 10960
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1763,7 +1763,7 @@
     "AssemblyVersion": "7.5.8.4",
     "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
     "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
-    "DownloadCount": 2594
+    "DownloadCount": 2605
   },
   {
     "Author": "Churin",
@@ -2104,7 +2104,7 @@
       "mgp"
     ],
     "InternalName": "Chocoholic",
-    "DownloadCount": 7590,
+    "DownloadCount": 7593,
     "LastUpdate": 1778089832,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/116/Chocoholic/versions/0.0.0.3/update/latest.zip",
@@ -2121,7 +2121,7 @@
     "Description": "Your personal vending machine.",
     "Tags": [],
     "InternalName": "Dropbox",
-    "DownloadCount": 51830,
+    "DownloadCount": 51836,
     "LastUpdate": 1783980806,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/27/Dropbox/versions/1.0.2.15/update/latest.zip",
@@ -2164,7 +2164,7 @@
       "gpose"
     ],
     "InternalName": "Hyperborea",
-    "DownloadCount": 55351,
+    "DownloadCount": 55352,
     "LastUpdate": 1795988719,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/45/Hyperborea/versions/1.0.1.3/update/latest.zip",
@@ -2196,7 +2196,7 @@
       "gather n chill"
     ],
     "InternalName": "GatherChill",
-    "DownloadCount": 16888,
+    "DownloadCount": 16921,
     "LastUpdate": 1797715823,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.17/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/138/GatherChill/versions/1.0.0.17/update/latest.zip",
@@ -2217,7 +2217,7 @@
       "Sanctuary"
     ],
     "InternalName": "ExplorersIcebox",
-    "DownloadCount": 56175,
+    "DownloadCount": 56180,
     "LastUpdate": 1779884677,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/64/ExplorersIcebox/versions/1.1.0.3/update/latest.zip",
@@ -2238,7 +2238,7 @@
       "Gatherers"
     ],
     "InternalName": "ChilledLeves",
-    "DownloadCount": 163829,
+    "DownloadCount": 163851,
     "LastUpdate": 1796734927,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/68/ChilledLeves/versions/1.0.2.7/update/latest.zip",
@@ -2257,7 +2257,7 @@
       "Gatherers"
     ],
     "InternalName": "ICE",
-    "DownloadCount": 1402774,
+    "DownloadCount": 1402895,
     "LastUpdate": 1797461507,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/70/ICE/versions/1.0.0.8/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/70/ICE/versions/1.0.0.8/update/latest.zip",
@@ -2283,7 +2283,7 @@
     "Description": "Your personal Henchman doing all the heavy lifting for you!\n\n- A/B Rank Farmer\n- Hunt Logs\n- Hunt Bills\n- Retainer Creation\n- Character Creation\n- Multi Account Trading\n- Multicharacter Ocean Fishing Cycler\n- Chocobokeeps\nand more to come.",
     "Tags": [],
     "InternalName": "Henchman",
-    "DownloadCount": 290862,
+    "DownloadCount": 290882,
     "LastUpdate": 1797442703,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.12/update/latest.zip",
@@ -2300,7 +2300,7 @@
     "Description": "Your personal shopper who will take care of all your currency spendings!\n\nKnightshopper: because even knights deserve a squire for their shopping.",
     "Tags": [],
     "InternalName": "Knightshopper",
-    "DownloadCount": 25933,
+    "DownloadCount": 25944,
     "LastUpdate": 1796995073,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.7/update/latest.zip",
@@ -2323,7 +2323,7 @@
       "collections"
     ],
     "InternalName": "MogVault",
-    "DownloadCount": 7025,
+    "DownloadCount": 7041,
     "LastUpdate": 1797931939,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.9/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/186/MogVault/versions/1.0.0.9/update/latest.zip",
@@ -2344,7 +2344,7 @@
       "smartnav"
     ],
     "InternalName": "MappingTheRealm",
-    "DownloadCount": 68387,
+    "DownloadCount": 68429,
     "LastUpdate": 1797083287,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/189/MappingTheRealm/versions/1.0.0.24/update/latest.zip",
@@ -2361,7 +2361,7 @@
     "Description": "Better Grand Company Deliveries",
     "Tags": [],
     "InternalName": "Deliveroo",
-    "DownloadCount": 20155,
+    "DownloadCount": 20160,
     "LastUpdate": 1777864065,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/79/Deliveroo/versions/7.5.0.2/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/79/Deliveroo/versions/7.5.0.2/update/latest.zip",
@@ -2383,7 +2383,7 @@
       "yeet"
     ],
     "InternalName": "ARDiscard",
-    "DownloadCount": 5521,
+    "DownloadCount": 5522,
     "LastUpdate": 1777603212,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/80/ARDiscard/versions/8.5/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/80/ARDiscard/versions/8.5/update/latest.zip",
@@ -2458,7 +2458,7 @@
       "gearsets"
     ],
     "InternalName": "Gearsetter",
-    "DownloadCount": 42195,
+    "DownloadCount": 42206,
     "LastUpdate": 1777759856,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/98/Gearsetter/versions/4.3/update/latest.zip",
@@ -2479,7 +2479,7 @@
       "missions"
     ],
     "InternalName": "Squadronista",
-    "DownloadCount": 9971,
+    "DownloadCount": 9972,
     "LastUpdate": 1778554077,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/101/Squadronista/versions/7.5.0.0/update/latest.zip",
@@ -2505,14 +2505,14 @@
       "\"AoE\""
     ],
     "InternalName": "VIWI",
-    "DownloadCount": 47360,
-    "LastUpdate": 1798119340,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.67/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.67/update/latest.zip",
-    "AssemblyVersion": "0.0.0.67",
+    "DownloadCount": 47655,
+    "LastUpdate": 1798155825,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.68/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/108/VIWI/versions/0.0.0.68/update/latest.zip",
+    "AssemblyVersion": "0.0.0.68",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "workshoppa fixes maybe",
+    "Changelog": "workshoppa fix pt2",
     "IconUrl": "https://puni.sh/api/plugins/icon/108"
   },
   {
@@ -2531,7 +2531,7 @@
       "erdelf"
     ],
     "InternalName": "AutoDuty",
-    "DownloadCount": 2601123,
+    "DownloadCount": 2601589,
     "LastUpdate": 1797979301,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.409/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.409/update/latest.zip",
@@ -2564,7 +2564,7 @@
       "erdelf"
     ],
     "InternalName": "FCTracker",
-    "DownloadCount": 8165,
+    "DownloadCount": 8170,
     "LastUpdate": 1797539319,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.45/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/135/FCTracker/versions/0.0.0.45/update/latest.zip",
@@ -2652,7 +2652,7 @@
       "venture lists"
     ],
     "InternalName": "ARControl",
-    "DownloadCount": 4723,
+    "DownloadCount": 4724,
     "LastUpdate": 1787594633,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/99/ARControl/versions/8.7/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/99/ARControl/versions/8.7/update/latest.zip",
@@ -2689,45 +2689,6 @@
   },
   {
     "Author": "Valenth Siveria",
-    "Name": "BlackJack Buttler",
-    "Punchline": "Good evening. I'm your BlackJack Buttler - quietly tracking the table and offering the right hint at the right time.",
-    "Description": "/bjb - opens the blackjack buttler tool",
-    "Tags": [
-      "BlackJack",
-      "Helper",
-      "Chat",
-      "Management",
-      "Casino",
-      "Venue",
-      "Club",
-      "Timers",
-      "Automation"
-    ],
-    "InternalName": "BlackJackButtler",
-    "DownloadCount": 3698,
-    "LastUpdate": 1797955142,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.2.0/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.2.0/update/latest.zip",
-    "AssemblyVersion": "2.0.2.0",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "The big Casino Management Update\n\n- Fixed NextRound and Ready Start not automatically starting single-player rounds.\n- Enabled Ready Skip for solo players and removed the multiplayer-only autostart setting.\n- Fixed player sound effects showing up in unrelated group chat messages.\n- Fixed sound effects not working correctly in conditional commands and nested command references.\n- Replaced global result rules with individual templates for Winners, Pushed, Lost and Busted.\n- Empty result categories are now hidden by default. Also removed duplicate separators.\n- Added optional fallback text for empty result categories.\n- Added ${lost} and <lost> without breaking compatibility with ${loosers} and <loosers>.\n- Added a live preview for different short-result scenarios without text wrapping.\n- Moved the 400px preview next to the fixed-width template fields and added a reset button.\n- Short-result templates are now included in presets, previews and configuration imports.\n- Added a PF button to the main header with a preview of the current recruitment settings.\n- Added My World and Cross-world recruitment under Settings > PF, next to Bet.\n- Added optional 4-digit passwords and Off/On switches for Password and Alliance.\n- Automatic recruitment now allows all roles and all four game languages.\n- Added alliance recruitment for up to 24 players.\n- Added raid unlock detection per character. The Labyrinth of the Ancients is used by default if unlocked.\n- The raid selector is only shown in alliance mode. Alliance recruitment is disabled if no raid is unlocked.\n- Fixed Party Finder using the wrong recruitment type after switching between parties and alliances.\n- Recruitment settings, languages and role restrictions are now checked before submission.\n- Ctrl-click END to close your own listing without affecting another player's recruitment.\n- Party Finder settings and passwords are not included in shared presets.\n- Added a Timers page for recurring schedules, specific times and game events.\n- Added triggers for player arrivals, departures, actions, player counts, trades and withdrawals.\n- Added event delays, interval alignment, execution windows and support for multiple active time ranges.\n- Added timer conditions for table state, player count and statistics status.\n- Added <s_t> for the affected player and <s_a> for the accumulated event amount.\n- Timers can run multiple actions in a configurable order.\n- Added timer actions for commands, custom buttons, system events, chat messages and payouts to all active players.\n- Added TableOpen and PFOpen actions, which also work while the plugin window is closed.\n- Scheduled openings no longer interfere with existing table sessions or active recruitment.\n- Scheduled openings will not overwrite a session waiting to be recovered.\n- Timer conditions are now checked once per action list, so opening a table won't interrupt the following actions.\n- Queued actions now wait for pending commands, follow-ups, recruitment and payouts.\n- Added optional housing restrictions and automatic timer activation when entering a venue.\n- Location-bound timers pause outside their venue. Pending actions are canceled when leaving.\n- Fixed area loading triggering another arrival event at the same address.\n- Timer fields now use HH:MM. An asterisk indicates saved seconds, which are kept until the field is edited.\n- Cleaned up timer field alignment, indented time ranges and actions, and removed duplicate numbers.\n- Added timer filtering, reordering, individual colors and collapsible headers showing venue addresses.\n- Added a Try button to run all actions immediately, ignoring location, schedule and conditions. This also executes actual payouts!\n- Added D to duplicate timers and betting presets. Ctrl-click X to delete them.\n- Duplicates are inactive by default, with automatic activation turned off.\n- Added a centered Club Assistant next to + Create without dimming or blocking the screen.\n- The Club Assistant has five setup steps: club details, betting, shouts, opening actions and review.\n- Added club names, local opening times, optional addresses and a closing-time preview for timed events.\n- The betting step can be skipped and uses the same limit editor as Settings > Bet.\n- Default club limits are 50,000 - 500,000 gil, with the 1,000,000 gil VIP tier disabled.\n- Club presets activate on the next visit to their assigned venue. Presets without an address can be activated manually.\n- Added one-time and repeating shouts using commands or custom buttons, including overnight schedules.\n- Added separate options to open the table and start Party Finder before the first shout.\n- The default lead time is two minutes and can be changed independently of the shout schedule.\n- Opening and shout timers are created separately with a shared random color, which can be changed during review.\n- Timers without selected actions are disabled. Ending a shout schedule does not close the table.\n- Reworked Settings > Bet with individually editable, color-coded presets and collapsible headers.\n- Added a permanent Default preset at the bottom of the list using the existing betting limits.\n- One active preset can override Default. Unchecking or deleting it switches back to Default.\n- Replaced Save as Preset with Add new Preset, which copies the current limits into a new preset at the top of the list.\n- Added arrow buttons to change preset priority and inline editing for names, colors, limits and VIP tiers.\n- Fixed preset name fields losing focus while typing. Changes to active limits are now applied immediately.\n- Added Set from current and separate address and activation switches for betting presets and timers.\n- Betting presets can now activate when entering a matching address, even with the plugin window closed.\n- Conflicting automatic assignments are now flagged. The first matching betting preset takes priority.\n- Separated timers and betting presets from settings and message presets. Timer assignments have been removed entirely.\n- Bet checkboxes are only kept if existing user presets contain different limits or active tiers.\n- Legacy bet assignments now select an existing matching betting preset or create one if needed.\n- Moved the 400px preset preview to the left and the preset list to the right.\n- Made preset assignment checkboxes more compact while keeping rounded corners and group spacing.\n- Opening a table now starts a new player statistics session without the old confirmation prompt.\n- Added optional bank statistics autostart. Disabled by default and synchronized between System and Stats.\n- Added a more compact Stats layout with a start/stop switch and collapsible Settings and Extra Stats sections.\n- The previous controls and manual corrections are still available through Old Layout.\n- Added detached tracking for deposits and payouts involving active players, independent of inventory gil.\n- Detached balances can go negative. The tracking mode cannot be changed during an active session.\n- Improved trade matching for similar player names, world suffixes and delayed trade confirmations.\n- When starting detached tracking, you can start at zero, resume the last session or cancel.\n- The last stopped detached session is now saved across plugin reloads.\n- Resuming a session keeps balances, tips and activity while excluding breaks from wage calculations.\n- Scheduled openings start bank tracking without a prompt if autostart is enabled.\n- Opening a table keeps already running statistics intact. Clearing a stopped session archives its report.\n- Added compact wage controls for fixed pay or intervals of 1, 15, 30, 60 or 120 minutes.\n- Added rounding examples for Up, Down and Even. Rounding is disabled for fixed wages.\n- Grouped profit cut, player bank deductions and house bank controls in Stats settings.\n- The house bank can now be excluded without losing its saved amount.\n- Added positive and negative tip adjustments through + Custom. The Money Ring adds by default and subtracts when holding Shift.\n- Added a dealer summary showing runtime, hands, unique players, deposits, payouts, tips, cut, wages and profit.\n- Reversed the result in Extra Stats: positive profit goes to the dealer, negative profit goes to the manager.\n- Extra Stats can now be copied as a formatted code block. The original manager report is still available.\n- Moved session trade statistics into a collapsible section.\n- Added persistent lifetime statistics per player, including highest win and total profit/loss.\n- Player statistics track hands, hits, stands, splits, double downs, wins, pushes, losses, busts, Charlies, natural blackjacks and dirty blackjacks.\n- New round logs now include structured player statistics.\n- Added analysis of older round logs with import progress and duplicate detection.\n- Added a permanent status bar at the bottom of every main window page.\n- Moved the game phase into the status bar alongside unique players, hands, table time and profit/loss.\n- Profit/loss in the status bar now matches the manager report, using fixed-width digits and dimmed leading zeros.\n- Profits and zero balances are shown in green, losses in orange.\n- Table time is counted from table opening. Shows --:--:-- while the table is closed or statistics are inactive.\n- Added a color-coded 24-hour timeline showing active periods, scheduled runs and the current time.\n- Added a countdown to the next timer, scrollable rows and hover details. These are unaffected by the editor filter.\n- Added housing detection through Lifestream, with native game data as a fallback.\n- The housing address shows the world, district, ward and plot or apartment, leaving 25px for the resize grip.\n- Click an address to copy it. The copy confirmation is only shown on hover for 15 seconds after copying.\n- Table and statistics activity are tracked separately. Unique players are counted by character and world.\n- Extended crash recovery to restore table time, player and hand counts, trade totals and detached balances.\n- Fixed recovery of open tables without active players or an ongoing round.\n- The previous session backup is kept until the new backup has been written successfully.\n- Reorganized navigation into Main, Settings, Presets, Timers, Messages, Commands, Regex, Stats, Draw Logic, Debug and Thanks to.\n- Added spacing between tab groups and separators to the sidebar and burger menu.\n- Reorganized Settings into Main, Bet, PF, Rules, Auto, Nearby, Time, Theme, System, Visual and DEBUG where available.\n- Split System into Money Ring and Other Settings, both collapsed by default.\n- Nearby Players is now disabled by default, with a removal notice next to its toggle in System > Other Settings.\n- While Nearby Players is disabled, its controls and preset assignments are hidden, and its alerts and automatic actions are stopped.\n- Added English and German guided tours, accessible through the question mark in the title bar.\n- Added a first-use walkthrough on Main and the option to take a full tour or just the current section.\n- Tutorial prompts can be moved around and have Previous, Next and Skip buttons.\n- Tours temporarily reveal hidden pages and collapsed sections without changing saved visibility settings.\n- Added isolated tutorial examples for timers, presets, messages, custom buttons, regex, statistics and debugging.\n- Included Modernized and Modernized Pro themes without overwriting existing theme files.\n- Moved general and custom button styling from Visual to Theme.\n- Added individual styles for default, active, highlighted and custom buttons, including colors, fonts, size and padding on each side.\n- Button styles apply to both the main window and detached button bar without overriding individual command settings.\n- Existing themes inherit missing button settings from Base and keep their legacy highlight colors.\n- Added nested, indented sections to Theme, Rules and Visual. All are collapsed by default.\n- Locked Base settings can now be browsed. The JSON editor also updates after visual changes.\n- Replaced Player Cross with Player Hands and brought back in-world card rendering through the Visual settings.\n- Single cards are centered, while larger hands are arranged in camera-facing fans with distance-aware outlines.\n- Added adjustable vertical spacing for split hands, defaulting to 0.30 yalms at normal scale.\n- Converted saved offsets and hand spacing to yalms without changing existing card positions.\n- Added <cameraPosition> and <HandSpacing> to Draw Logic and updated both the English and German references.\n- Replaced numeric suit color fields with color pickers and enlarged the suit previews on black and white backgrounds.\n- Unmodified default scripts in saved configurations and presets are updated automatically. Custom scripts are kept as-is.\n- Ctrl-click Create Default to load Player Hands without overwriting edited script files.\n- Fixed script auto-reload after restarting the plugin. Added a warning when falling back to the last working script.",
-    "IconUrl": "https://puni.sh/api/plugins/icon/118",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/118/image-7gvskrxy56w.png",
-      "https://s3.puni.sh/media/plugin/118/image-95qfvxbjnhd.png",
-      "https://s3.puni.sh/media/plugin/118/image-ekg8mc1qkz.png",
-      "https://s3.puni.sh/media/plugin/118/image-csd2tmwme97.png",
-      "https://s3.puni.sh/media/plugin/118/image-kfnhnpmnzi.png",
-      "https://s3.puni.sh/media/plugin/118/image-4nzeq9luw1h.png",
-      "https://s3.puni.sh/media/plugin/118/image-sqfrriuacyh.png",
-      "https://s3.puni.sh/media/plugin/118/image-dv09ix8lfp.png",
-      "https://s3.puni.sh/media/plugin/118/image-5hbwy85m885.png",
-      "https://s3.puni.sh/media/plugin/118/image-dnzxe9xcy0j.png"
-    ]
-  },
-  {
-    "Author": "Valenth Siveria",
     "Name": "AetherGotchi",
     "Punchline": "BLEEP - I AM HUNGRY!",
     "Description": "The AetherGotchi - Now it annoys you everywhere.",
@@ -2748,6 +2709,45 @@
     "ImageUrls": [
       "https://s3.puni.sh/media/plugin/191/image-iozjuf3ui4g.png",
       "https://s3.puni.sh/media/plugin/191/image-upd4bzifj5d.png"
+    ]
+  },
+  {
+    "Author": "Valenth Siveria",
+    "Name": "BlackJack Buttler",
+    "Punchline": "Good evening. I'm your BlackJack Buttler - quietly tracking the table and offering the right hint at the right time.",
+    "Description": "/bjb - opens the blackjack buttler tool",
+    "Tags": [
+      "BlackJack",
+      "Helper",
+      "Chat",
+      "Management",
+      "Casino",
+      "Venue",
+      "Club",
+      "Timers",
+      "Automation"
+    ],
+    "InternalName": "BlackJackButtler",
+    "DownloadCount": 3703,
+    "LastUpdate": 1797955142,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.2.0/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/118/BlackJackButtler/versions/2.0.2.0/update/latest.zip",
+    "AssemblyVersion": "2.0.2.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "The big Casino Management Update\n\n- Fixed NextRound and Ready Start not automatically starting single-player rounds.\n- Enabled Ready Skip for solo players and removed the multiplayer-only autostart setting.\n- Fixed player sound effects showing up in unrelated group chat messages.\n- Fixed sound effects not working correctly in conditional commands and nested command references.\n- Replaced global result rules with individual templates for Winners, Pushed, Lost and Busted.\n- Empty result categories are now hidden by default. Also removed duplicate separators.\n- Added optional fallback text for empty result categories.\n- Added ${lost} and <lost> without breaking compatibility with ${loosers} and <loosers>.\n- Added a live preview for different short-result scenarios without text wrapping.\n- Moved the 400px preview next to the fixed-width template fields and added a reset button.\n- Short-result templates are now included in presets, previews and configuration imports.\n- Added a PF button to the main header with a preview of the current recruitment settings.\n- Added My World and Cross-world recruitment under Settings > PF, next to Bet.\n- Added optional 4-digit passwords and Off/On switches for Password and Alliance.\n- Automatic recruitment now allows all roles and all four game languages.\n- Added alliance recruitment for up to 24 players.\n- Added raid unlock detection per character. The Labyrinth of the Ancients is used by default if unlocked.\n- The raid selector is only shown in alliance mode. Alliance recruitment is disabled if no raid is unlocked.\n- Fixed Party Finder using the wrong recruitment type after switching between parties and alliances.\n- Recruitment settings, languages and role restrictions are now checked before submission.\n- Ctrl-click END to close your own listing without affecting another player's recruitment.\n- Party Finder settings and passwords are not included in shared presets.\n- Added a Timers page for recurring schedules, specific times and game events.\n- Added triggers for player arrivals, departures, actions, player counts, trades and withdrawals.\n- Added event delays, interval alignment, execution windows and support for multiple active time ranges.\n- Added timer conditions for table state, player count and statistics status.\n- Added <s_t> for the affected player and <s_a> for the accumulated event amount.\n- Timers can run multiple actions in a configurable order.\n- Added timer actions for commands, custom buttons, system events, chat messages and payouts to all active players.\n- Added TableOpen and PFOpen actions, which also work while the plugin window is closed.\n- Scheduled openings no longer interfere with existing table sessions or active recruitment.\n- Scheduled openings will not overwrite a session waiting to be recovered.\n- Timer conditions are now checked once per action list, so opening a table won't interrupt the following actions.\n- Queued actions now wait for pending commands, follow-ups, recruitment and payouts.\n- Added optional housing restrictions and automatic timer activation when entering a venue.\n- Location-bound timers pause outside their venue. Pending actions are canceled when leaving.\n- Fixed area loading triggering another arrival event at the same address.\n- Timer fields now use HH:MM. An asterisk indicates saved seconds, which are kept until the field is edited.\n- Cleaned up timer field alignment, indented time ranges and actions, and removed duplicate numbers.\n- Added timer filtering, reordering, individual colors and collapsible headers showing venue addresses.\n- Added a Try button to run all actions immediately, ignoring location, schedule and conditions. This also executes actual payouts!\n- Added D to duplicate timers and betting presets. Ctrl-click X to delete them.\n- Duplicates are inactive by default, with automatic activation turned off.\n- Added a centered Club Assistant next to + Create without dimming or blocking the screen.\n- The Club Assistant has five setup steps: club details, betting, shouts, opening actions and review.\n- Added club names, local opening times, optional addresses and a closing-time preview for timed events.\n- The betting step can be skipped and uses the same limit editor as Settings > Bet.\n- Default club limits are 50,000 - 500,000 gil, with the 1,000,000 gil VIP tier disabled.\n- Club presets activate on the next visit to their assigned venue. Presets without an address can be activated manually.\n- Added one-time and repeating shouts using commands or custom buttons, including overnight schedules.\n- Added separate options to open the table and start Party Finder before the first shout.\n- The default lead time is two minutes and can be changed independently of the shout schedule.\n- Opening and shout timers are created separately with a shared random color, which can be changed during review.\n- Timers without selected actions are disabled. Ending a shout schedule does not close the table.\n- Reworked Settings > Bet with individually editable, color-coded presets and collapsible headers.\n- Added a permanent Default preset at the bottom of the list using the existing betting limits.\n- One active preset can override Default. Unchecking or deleting it switches back to Default.\n- Replaced Save as Preset with Add new Preset, which copies the current limits into a new preset at the top of the list.\n- Added arrow buttons to change preset priority and inline editing for names, colors, limits and VIP tiers.\n- Fixed preset name fields losing focus while typing. Changes to active limits are now applied immediately.\n- Added Set from current and separate address and activation switches for betting presets and timers.\n- Betting presets can now activate when entering a matching address, even with the plugin window closed.\n- Conflicting automatic assignments are now flagged. The first matching betting preset takes priority.\n- Separated timers and betting presets from settings and message presets. Timer assignments have been removed entirely.\n- Bet checkboxes are only kept if existing user presets contain different limits or active tiers.\n- Legacy bet assignments now select an existing matching betting preset or create one if needed.\n- Moved the 400px preset preview to the left and the preset list to the right.\n- Made preset assignment checkboxes more compact while keeping rounded corners and group spacing.\n- Opening a table now starts a new player statistics session without the old confirmation prompt.\n- Added optional bank statistics autostart. Disabled by default and synchronized between System and Stats.\n- Added a more compact Stats layout with a start/stop switch and collapsible Settings and Extra Stats sections.\n- The previous controls and manual corrections are still available through Old Layout.\n- Added detached tracking for deposits and payouts involving active players, independent of inventory gil.\n- Detached balances can go negative. The tracking mode cannot be changed during an active session.\n- Improved trade matching for similar player names, world suffixes and delayed trade confirmations.\n- When starting detached tracking, you can start at zero, resume the last session or cancel.\n- The last stopped detached session is now saved across plugin reloads.\n- Resuming a session keeps balances, tips and activity while excluding breaks from wage calculations.\n- Scheduled openings start bank tracking without a prompt if autostart is enabled.\n- Opening a table keeps already running statistics intact. Clearing a stopped session archives its report.\n- Added compact wage controls for fixed pay or intervals of 1, 15, 30, 60 or 120 minutes.\n- Added rounding examples for Up, Down and Even. Rounding is disabled for fixed wages.\n- Grouped profit cut, player bank deductions and house bank controls in Stats settings.\n- The house bank can now be excluded without losing its saved amount.\n- Added positive and negative tip adjustments through + Custom. The Money Ring adds by default and subtracts when holding Shift.\n- Added a dealer summary showing runtime, hands, unique players, deposits, payouts, tips, cut, wages and profit.\n- Reversed the result in Extra Stats: positive profit goes to the dealer, negative profit goes to the manager.\n- Extra Stats can now be copied as a formatted code block. The original manager report is still available.\n- Moved session trade statistics into a collapsible section.\n- Added persistent lifetime statistics per player, including highest win and total profit/loss.\n- Player statistics track hands, hits, stands, splits, double downs, wins, pushes, losses, busts, Charlies, natural blackjacks and dirty blackjacks.\n- New round logs now include structured player statistics.\n- Added analysis of older round logs with import progress and duplicate detection.\n- Added a permanent status bar at the bottom of every main window page.\n- Moved the game phase into the status bar alongside unique players, hands, table time and profit/loss.\n- Profit/loss in the status bar now matches the manager report, using fixed-width digits and dimmed leading zeros.\n- Profits and zero balances are shown in green, losses in orange.\n- Table time is counted from table opening. Shows --:--:-- while the table is closed or statistics are inactive.\n- Added a color-coded 24-hour timeline showing active periods, scheduled runs and the current time.\n- Added a countdown to the next timer, scrollable rows and hover details. These are unaffected by the editor filter.\n- Added housing detection through Lifestream, with native game data as a fallback.\n- The housing address shows the world, district, ward and plot or apartment, leaving 25px for the resize grip.\n- Click an address to copy it. The copy confirmation is only shown on hover for 15 seconds after copying.\n- Table and statistics activity are tracked separately. Unique players are counted by character and world.\n- Extended crash recovery to restore table time, player and hand counts, trade totals and detached balances.\n- Fixed recovery of open tables without active players or an ongoing round.\n- The previous session backup is kept until the new backup has been written successfully.\n- Reorganized navigation into Main, Settings, Presets, Timers, Messages, Commands, Regex, Stats, Draw Logic, Debug and Thanks to.\n- Added spacing between tab groups and separators to the sidebar and burger menu.\n- Reorganized Settings into Main, Bet, PF, Rules, Auto, Nearby, Time, Theme, System, Visual and DEBUG where available.\n- Split System into Money Ring and Other Settings, both collapsed by default.\n- Nearby Players is now disabled by default, with a removal notice next to its toggle in System > Other Settings.\n- While Nearby Players is disabled, its controls and preset assignments are hidden, and its alerts and automatic actions are stopped.\n- Added English and German guided tours, accessible through the question mark in the title bar.\n- Added a first-use walkthrough on Main and the option to take a full tour or just the current section.\n- Tutorial prompts can be moved around and have Previous, Next and Skip buttons.\n- Tours temporarily reveal hidden pages and collapsed sections without changing saved visibility settings.\n- Added isolated tutorial examples for timers, presets, messages, custom buttons, regex, statistics and debugging.\n- Included Modernized and Modernized Pro themes without overwriting existing theme files.\n- Moved general and custom button styling from Visual to Theme.\n- Added individual styles for default, active, highlighted and custom buttons, including colors, fonts, size and padding on each side.\n- Button styles apply to both the main window and detached button bar without overriding individual command settings.\n- Existing themes inherit missing button settings from Base and keep their legacy highlight colors.\n- Added nested, indented sections to Theme, Rules and Visual. All are collapsed by default.\n- Locked Base settings can now be browsed. The JSON editor also updates after visual changes.\n- Replaced Player Cross with Player Hands and brought back in-world card rendering through the Visual settings.\n- Single cards are centered, while larger hands are arranged in camera-facing fans with distance-aware outlines.\n- Added adjustable vertical spacing for split hands, defaulting to 0.30 yalms at normal scale.\n- Converted saved offsets and hand spacing to yalms without changing existing card positions.\n- Added <cameraPosition> and <HandSpacing> to Draw Logic and updated both the English and German references.\n- Replaced numeric suit color fields with color pickers and enlarged the suit previews on black and white backgrounds.\n- Unmodified default scripts in saved configurations and presets are updated automatically. Custom scripts are kept as-is.\n- Ctrl-click Create Default to load Player Hands without overwriting edited script files.\n- Fixed script auto-reload after restarting the plugin. Added a warning when falling back to the last working script.",
+    "IconUrl": "https://puni.sh/api/plugins/icon/118",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/118/image-7gvskrxy56w.png",
+      "https://s3.puni.sh/media/plugin/118/image-95qfvxbjnhd.png",
+      "https://s3.puni.sh/media/plugin/118/image-ekg8mc1qkz.png",
+      "https://s3.puni.sh/media/plugin/118/image-csd2tmwme97.png",
+      "https://s3.puni.sh/media/plugin/118/image-kfnhnpmnzi.png",
+      "https://s3.puni.sh/media/plugin/118/image-4nzeq9luw1h.png",
+      "https://s3.puni.sh/media/plugin/118/image-sqfrriuacyh.png",
+      "https://s3.puni.sh/media/plugin/118/image-dv09ix8lfp.png",
+      "https://s3.puni.sh/media/plugin/118/image-5hbwy85m885.png",
+      "https://s3.puni.sh/media/plugin/118/image-dnzxe9xcy0j.png"
     ]
   },
   {
@@ -2782,7 +2782,7 @@
       "calendar"
     ],
     "InternalName": "Burnout",
-    "DownloadCount": 458,
+    "DownloadCount": 459,
     "LastUpdate": 1780417356,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/123/Burnout/versions/1.0.0.1/update/latest.zip",
@@ -2804,7 +2804,7 @@
       "Lifestream"
     ],
     "InternalName": "ActiveVenueFinder",
-    "DownloadCount": 1220,
+    "DownloadCount": 1221,
     "LastUpdate": 1791940244,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/129/ActiveVenueFinder/versions/2.2.0.1/update/latest.zip",
@@ -2840,34 +2840,6 @@
   },
   {
     "Author": "Valenth Siveria",
-    "Name": "Throw Crap Out",
-    "Punchline": "Don't carry your old stuff around",
-    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
-    "Tags": [
-      "armoury",
-      "cleanup",
-      "inventory",
-      "sorting",
-      "gear"
-    ],
-    "InternalName": "ThrowCrapOut",
-    "DownloadCount": 517,
-    "LastUpdate": 1797522769,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
-    "AssemblyVersion": "0.6.0.7",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": "15",
-    "Changelog": "0.6.0.7: Log copy implementation and possible sort stuck fix",
-    "IconUrl": "https://puni.sh/api/plugins/icon/182",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
-      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
-      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
-    ]
-  },
-  {
-    "Author": "Valenth Siveria",
     "Name": "Saru",
     "Punchline": "JavaScript automation scripts and collected object information.",
     "Description": "/saru opens the Saru workspace. /saru start <scriptname> starts a script and /saru stop stops all running scripts.",
@@ -2891,6 +2863,34 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/179"
   },
   {
+    "Author": "Valenth Siveria",
+    "Name": "Throw Crap Out",
+    "Punchline": "Don't carry your old stuff around",
+    "Description": "Wiht ThrowCrapOut (/tco) you can sort, clear out and free your Space in your Armoury. It allows you to sort your Armoury and pull out Gear not assigned to a Gearset.\n\n\nFeatures:\n- Sort = Just sorts your Gear in your Armoury by Item Level descending.\n- Split = Basically like Sort, but moving Non-Gearset Gear to the end Slots of each Category.\n- Clear = Pulls out your Non-Gearset Gear out of your Armoury to your Inventory.\n\nAllows to clear out one category by another (default) or just taking the highest Item Level of Non-Gearset Gear one after another across the Categories to your Inventory.\n\n\nDefine a limit of free Inventory Space to keep, if you have way too much old gear stuff in your Armoury.\n\n\nDefine, which Categories should be handled, and which not.\n\n\nVisual feedback for the sorting. Never guess anymore, how unsorted and chaotic your Armoury maybe looks like. TCO will take care of it.\n\n\nCommands:\n\n\n- /tco\n- /tco settings\n- /tco sort\n- /tco split\n- /tco clear\n\n\nLanguage support for the 4 main Languages.",
+    "Tags": [
+      "armoury",
+      "cleanup",
+      "inventory",
+      "sorting",
+      "gear"
+    ],
+    "InternalName": "ThrowCrapOut",
+    "DownloadCount": 518,
+    "LastUpdate": 1797522769,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/182/ThrowCrapOut/versions/0.6.0.7/update/latest.zip",
+    "AssemblyVersion": "0.6.0.7",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": "15",
+    "Changelog": "0.6.0.7: Log copy implementation and possible sort stuck fix",
+    "IconUrl": "https://puni.sh/api/plugins/icon/182",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/182/image-rm6a1mjx2dn.png",
+      "https://s3.puni.sh/media/plugin/182/image-53qrvt3xkis.png",
+      "https://s3.puni.sh/media/plugin/182/image-biyxigl53tm.png"
+    ]
+  },
+  {
     "Author": "xan_0",
     "Name": "Cope, Seethe, Meld",
     "Punchline": "Why would you make a plugin for something you do once or twice an expansion?",
@@ -2900,7 +2900,7 @@
       "automation"
     ],
     "InternalName": "CopeSeetheMeld",
-    "DownloadCount": 7007,
+    "DownloadCount": 7009,
     "LastUpdate": 1783019821,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/69/CopeSeetheMeld/versions/0.0.3.1/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/69/CopeSeetheMeld/versions/0.0.3.1/update/latest.zip",
@@ -2925,7 +2925,7 @@
       "dungeon"
     ],
     "InternalName": "NecroLens",
-    "DownloadCount": 78784,
+    "DownloadCount": 78787,
     "LastUpdate": 1777738526,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/53/NecroLens/versions/1.0.8.12/update/latest.zip",
@@ -2971,7 +2971,7 @@
     "Description": "Advanced inventory management with safety filters and auto-discard",
     "Tags": [],
     "InternalName": "wahventory",
-    "DownloadCount": 67016,
+    "DownloadCount": 67020,
     "LastUpdate": 1797297933,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/91/wahventory/versions/20.0.0.12/update/latest.zip",
@@ -2987,7 +2987,7 @@
     "Description": "Jumping Puzzle Directory for the Strange Housing Discord",
     "Tags": [],
     "InternalName": "WahJumps",
-    "DownloadCount": 4093,
+    "DownloadCount": 4096,
     "LastUpdate": 1797297836,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/93/WahJumps/versions/20.0.0.3/update/latest.zip",
@@ -3070,7 +3070,7 @@
       "travel"
     ],
     "InternalName": "BstHelper",
-    "DownloadCount": 1704,
+    "DownloadCount": 1705,
     "LastUpdate": 1789231486,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/176/BstHelper/versions/0.1.7.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/176/BstHelper/versions/0.1.7.0/update/latest.zip",
@@ -3092,7 +3092,7 @@
       "utility"
     ],
     "InternalName": "WahTools",
-    "DownloadCount": 31022,
+    "DownloadCount": 31036,
     "LastUpdate": 1797861547,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.101/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/180/WahTools/versions/20.0.0.101/update/latest.zip",
@@ -3202,7 +3202,7 @@
       "Cutscene"
     ],
     "InternalName": "Skippy",
-    "DownloadCount": 11447,
+    "DownloadCount": 11454,
     "LastUpdate": 1797171315,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/130/Skippy/versions/2.3.2.0/update/latest.zip",
@@ -3234,7 +3234,7 @@
       "AbilityFix"
     ],
     "InternalName": "CatTweaks",
-    "DownloadCount": 594,
+    "DownloadCount": 595,
     "LastUpdate": 1797858248,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.6.1.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/190/CatTweaks/versions/1.6.1.0/update/latest.zip",
@@ -3323,7 +3323,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 548,
+    "DownloadCount": 549,
     "RepoTitle": "XA",
     "SourceRepoName": "Aethertek-Plugin-Manager",
     "SourceRepoUrl": "https://github.com/xa-io/Aethertek-Plugin-Manager"
@@ -3378,7 +3378,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.79/latest.zip",
     "LastUpdate": 1798066673,
     "Changelog": "v0.0.0.79 release of XA Slave.",
-    "DownloadCount": 11601,
+    "DownloadCount": 11611,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Slave",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Slave"
@@ -3460,7 +3460,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/BMRVariantLoader-Public/releases/download/v3.5.0.5/latest.zip",
     "DownloadCountBasis": "bmr-package-v1",
-    "DownloadCount": 7941,
+    "DownloadCount": 7964,
     "RepoTitle": "Dhog",
     "SourceRepoName": "BMRVariantLoader-Public",
     "SourceRepoUrl": "https://github.com/McVaxius/BMRVariantLoader-Public"
@@ -3488,7 +3488,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 13928,
+    "DownloadCount": 13939,
     "RepoTitle": "Dhog",
     "SourceRepoName": "FrenRider",
     "SourceRepoUrl": "https://github.com/McVaxius/FrenRider"
@@ -3533,7 +3533,7 @@
     "IsTestingExclusive": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/LootGoblin/master/LootGoblin/images/icon.png",
-    "DownloadCount": 15311,
+    "DownloadCount": 15327,
     "RepoTitle": "Dhog",
     "SourceRepoName": "LootGoblin",
     "SourceRepoUrl": "https://github.com/McVaxius/LootGoblin"
@@ -3561,7 +3561,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 11085,
+    "DownloadCount": 11097,
     "RepoTitle": "Dhog",
     "SourceRepoName": "MOGTOME",
     "SourceRepoUrl": "https://github.com/McVaxius/MOGTOME"
@@ -3594,7 +3594,7 @@
     "IsTestingExclusive": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/VERMAXION/master/VERMAXION/images/icon.png",
-    "DownloadCount": 12982,
+    "DownloadCount": 13001,
     "RepoTitle": "Dhog",
     "SourceRepoName": "VERMAXION",
     "SourceRepoUrl": "https://github.com/McVaxius/VERMAXION"
@@ -3704,7 +3704,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/DPS/releases/download/v4.0.0.5/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/DPS/master/DPS/images/icon.png",
-    "DownloadCount": 3317,
+    "DownloadCount": 3318,
     "RepoTitle": "Dhog",
     "SourceRepoName": "DPS",
     "SourceRepoUrl": "https://github.com/McVaxius/DPS"
@@ -3781,7 +3781,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/ChokeAbo/releases/download/v2.0.0.30/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/ChokeAbo/releases/download/v2.0.0.30/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/ChokeAbo/main/ChokeAbo/images/icon.png",
-    "DownloadCount": 2900,
+    "DownloadCount": 2901,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ChokeAbo",
     "SourceRepoUrl": "https://github.com/McVaxius/ChokeAbo"
@@ -3835,7 +3835,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/botology/releases/download/v3.1.0.12/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/botology/releases/download/v3.1.0.12/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/botology/main/botology/images/icon.png",
-    "DownloadCount": 3598,
+    "DownloadCount": 3599,
     "RepoTitle": "Dhog",
     "SourceRepoName": "botology",
     "SourceRepoUrl": "https://github.com/McVaxius/botology"
@@ -3892,7 +3892,7 @@
     "ImageUrls": [
       "https://github.com/McVaxius/footballer/releases/download/v2.0.0.26/preview-1.png"
     ],
-    "DownloadCount": 1140,
+    "DownloadCount": 1143,
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
     "SourceRepoUrl": "https://github.com/McVaxius/footballer"
@@ -3919,7 +3919,7 @@
     "DownloadLinkInstall": "https://github.com/McVaxius/ADS/releases/download/v2.2.0.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/ADS/releases/download/v2.2.0.2/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/ADS/main/ADS/images/icon.png",
-    "DownloadCount": 15309,
+    "DownloadCount": 15316,
     "RepoTitle": "Dhog",
     "SourceRepoName": "ADS",
     "SourceRepoUrl": "https://github.com/McVaxius/ADS"
@@ -3950,7 +3950,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LoadPriority": 0,
-    "DownloadCount": 2858,
+    "DownloadCount": 2860,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dad",
     "SourceRepoUrl": "https://github.com/McVaxius/dad"
@@ -3975,7 +3975,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 704,
+    "DownloadCount": 705,
     "RepoTitle": "Dhog",
     "SourceRepoName": "mom-public",
     "SourceRepoUrl": "https://github.com/McVaxius/mom-public"
@@ -4027,7 +4027,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1822,
+    "DownloadCount": 1825,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public"
@@ -4038,7 +4038,7 @@
     "Author": "WigglyMuffin, CryoTechnic",
     "DalamudApiLevel": 15,
     "Description": "Formerly Questionable.\n\nAutomates quests from accept to turn-in - main scenario, class and job, allied society and side quests.\n\nSmart navigation plans the route across zones using aetherytes, aethernet and transports, then walks you to each objective. Dialogue, interactions and turn-ins are handled for you.",
-    "DownloadCount": 18752,
+    "DownloadCount": 18761,
     "DownloadLinkInstall": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.37/latest.zip",
     "DownloadLinkTesting": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.37/latest.zip",
@@ -4065,7 +4065,7 @@
     "Author": "WigglyMuffin",
     "DalamudApiLevel": 15,
     "Description": "Uploads your game statistics (such as quest progress, gil, retainer stats) to an InfluxDB or QuestDB instance, making it possible to automatically track your progress through external tools such as Grafana.\n\nOriginally created by Liza Carvelli.",
-    "DownloadCount": 4815,
+    "DownloadCount": 4816,
     "DownloadLinkInstall": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "DownloadLinkUpdate": "https://github.com/WigglyMuffin/Influx/releases/download/v7.5.4/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/WigglyMuffin/DalamudPlugins/main/icons/Influx.png",
@@ -4086,7 +4086,7 @@
     "Author": "MacaronDream, DhogGPT, XA",
     "DalamudApiLevel": 15,
     "Description": "Automated character rotation and quest sequence execution for Questionable.\n\nAutomates multi-character MSQ progression by intelligently switching between characters based on quest completion and level requirements. Features include:\n- Automatic character switching and quest tracking\n- MSQ progression monitoring across all characters\n- Allied Society quest rotation and prioritization\n- Event quest automation with prerequisite checking\n- Chauffeur Mode for following main character through quests\n- Data Center travel automation\n- Stop point configuration for controlled progression\n\nRequired Plugins: Questionable, AutoRetainer",
-    "DownloadCount": 8702,
+    "DownloadCount": 8705,
     "DownloadLinkInstall": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.39/QSTCompanion.zip",
     "DownloadLinkUpdate": "https://github.com/MacaronDream/QSTCompanion/releases/download/v1.1.39/QSTCompanion.zip",
     "IconUrl": "https://raw.githubusercontent.com/MacaronDream/QSTCompanion/main/icon.png",
@@ -4375,7 +4375,7 @@
       "automation"
     ],
     "InternalName": "FCCH",
-    "DownloadCount": 4194,
+    "DownloadCount": 4196,
     "LastUpdate": 1797556127,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.7.0.0/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/149/FCCH/versions/2.7.0.0/update/latest.zip",
@@ -5178,7 +5178,7 @@
     "Author": "Sevii",
     "DalamudApiLevel": 15,
     "Description": "Auto updates mods and allows for more customization such as color and compositing onto other files",
-    "DownloadCount": 275481,
+    "DownloadCount": 275484,
     "DownloadLinkInstall": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkTesting": "https://aetherment.sevii.dev/plugin/install",
     "DownloadLinkUpdate": "https://aetherment.sevii.dev/plugin/update",
